@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="it">
 <head>
@@ -27,6 +26,7 @@ body {
     height: 25%;
     cursor: pointer;
     border: 1px solid #fff;
+    box-sizing: border-box;
     background-color: #001122;
     background-size: 400px 400px;
     background-repeat: no-repeat;
@@ -44,47 +44,118 @@ body {
     background: white;
     border-radius: 10px;
     display: none;
-    width: 300px;
+    width: 340px;
     text-align: center;
     box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+#options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 10px 0;
+}
+.option-btn {
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fafafa;
+    cursor: pointer;
+    text-align: left;
+}
+.option-btn:hover:not(:disabled) {
+    background: #e8f0ff;
+}
+.option-btn.correct {
+    background: #c8f2c8;
+    border-color: #3a9a3a;
+}
+.option-btn.wrong {
+    background: #f6c6c6;
+    border-color: #c03a3a;
+}
+#feedback {
+    font-weight: bold;
+    min-height: 1.2em;
+}
+#score {
+    margin-top: 10px;
+    font-size: 16px;
 }
 </style>
 </head>
 <body>
 <h1>🧩 Puzzle Quiz</h1>
 <div id="puzzle-container"></div>
+<div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
     <p id="question-text"></p>
-    <input id="answer-input" type="text" placeholder="Scrivi la risposta…">
-    <br><br>
-    <button id="confirm-btn">Conferma</button>
+    <div id="options"></div>
+    <p id="feedback"></p>
     <button id="cancel-btn">Annulla</button>
 </div>
 <script>
-    const questions = [
-        "Difensore o Attaccante, Alessia deriva dal greco Álexis, che significa? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-        "2000 o 1998, in quale anno Alessia è stato il nome più diffuso? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-        "8 o 9, In quale giorno di Gennaio si può festeggiare Sant'Alessia? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-         "17 o 18, In quale giorno di Luglio si festeggia Sant'Alessio? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-         "1853 o 1863, Quando è stato fondato il Polimi? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-         "Brioschi o Matteucci, Chi ha fondato il Polimi? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-         "Donatella o Ferruccio, come si chiama l'attuale rettore/trice del Polimi? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-         "Ankang o Xi'an, in quale città Cinese ha una sede il Polimi? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-         "Della Liberazione o Della Repubblica, San Marco è il giorno della festa...? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-         "Forte Scudo o Grande Martello, marcus in latino significava...? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-         "Vero o Falso, esiste San Malco? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-         "Vero o Falso, Il vangelo di Marco è stato il primo a essere scritto? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-         "1906 o 1907, quando nacque quella ciofeca di Polito :)? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-         "Del Valentino o Di Racconigi, quale Castello fu la prima sede del Polito? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-         "Stefano o Guido, come si chiama l'attuale rettore del Polito? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
-         "Sirdaryo o Tashkent, in quale città Uzbeka ha una sede il Polito? (Rispondere con la risposta ERRATA, stile Avanti un Altro)",
+const questions = [
+    { q: "Da dove deriva il nome \"dicembre\"?",
+      options: ["Dal latino decem: era il decimo mese del calendario romano", "Dal nome di un imperatore romano", "Da una divinità romana dell'inverno", "Dal latino dies, \"giorno\", per le giornate brevi"],
+      answer: 0 },
+    { q: "Intorno a quale data cade il solstizio d'inverno nell'emisfero boreale?",
+      options: ["1 dicembre", "13 dicembre", "21-22 dicembre", "31 dicembre"],
+      answer: 2 },
+    { q: "Quale giornata internazionale si celebra il 1° dicembre?",
+      options: ["Giornata mondiale dei diritti umani", "Giornata mondiale contro l'AIDS", "Giornata internazionale della montagna", "Giornata mondiale del suolo"],
+      answer: 1 },
+    { q: "Quale pietra è tradizionalmente associata ai nati a dicembre?",
+      options: ["Granato", "Ametista", "Turchese", "Opale"],
+      answer: 2 },
+    { q: "Quali segni zodiacali cadono a dicembre?",
+      options: ["Scorpione e Sagittario", "Sagittario e Capricorno", "Capricorno e Acquario", "Bilancia e Scorpione"],
+      answer: 1 },
+    { q: "In quale giorno si festeggia Santa Lucia?",
+      options: ["6 dicembre", "8 dicembre", "13 dicembre", "24 dicembre"],
+      answer: 2 },
+    { q: "Perché i Premi Nobel vengono consegnati ogni anno il 10 dicembre?",
+      options: ["È il giorno di nascita di Alfred Nobel", "È l'anniversario della morte di Alfred Nobel", "È la data della fondazione della Svezia", "È il giorno in cui fu inventata la dinamite"],
+      answer: 1 },
+    { q: "Il 7 dicembre 1941 il Giappone attaccò una base americana. Quale?",
+      options: ["Midway", "Guam", "Pearl Harbor", "Okinawa"],
+      answer: 2 },
+    { q: "Chi realizzò il primo volo a motore controllato, il 17 dicembre 1903?",
+      options: ["I fratelli Montgolfier", "I fratelli Wright", "Charles Lindbergh", "Alberto Santos-Dumont"],
+      answer: 1 },
+    { q: "In quale anno, a dicembre, si dissolse ufficialmente l'Unione Sovietica?",
+      options: ["1989", "1990", "1991", "1993"],
+      answer: 2 },
+    { q: "Quanti giorni dura Hanukkah, la festa ebraica delle luci?",
+      options: ["3", "7", "8", "12"],
+      answer: 2 },
+    { q: "Cosa fu promulgato in Italia il 27 dicembre 1947?",
+      options: ["Lo Statuto Albertino", "La Costituzione della Repubblica Italiana", "Il Codice civile", "Il Trattato di pace di Parigi"],
+      answer: 1 },
+    { q: "La stella di Natale (Poinsettia) è originaria di quale Paese?",
+      options: ["Messico", "Germania", "Cina", "Israele"],
+      answer: 0 },
+    { q: "Santo Stefano, festeggiato il 26 dicembre, è ricordato come:",
+      options: ["Il primo papa", "Il primo martire cristiano", "Il patrono dei viaggiatori", "Uno dei Re Magi"],
+      answer: 1 },
+    { q: "Chi raggiunse per primo il Polo Sud, il 14 dicembre 1911?",
+      options: ["Robert Falcon Scott", "Ernest Shackleton", "Roald Amundsen", "Umberto Nobile"],
+      answer: 2 },
+    { q: "Il 7 dicembre, a Milano, si inaugura la stagione di quale teatro?",
+      options: ["Teatro San Carlo", "La Fenice", "Teatro alla Scala", "Teatro Regio"],
+      answer: 2 }
 ];
-const answers = [
-    "Attaccante", "1998", "8", "18", "1853", "Matteucci", "Ferruccio", "Ankang", "Della Repubblica",
-    "Forte Scudo", "Falso", "Falso", "1907", "Di Racconigi", "Guido", "Sirdaryo"];
 
 const container = document.getElementById("puzzle-container");
+const box = document.getElementById("question-box");
+const qText = document.getElementById("question-text");
+const optionsBox = document.getElementById("options");
+const feedback = document.getElementById("feedback");
+const cancelBtn = document.getElementById("cancel-btn");
+const scoreEl = document.getElementById("score");
 let selectedIndex = null;
+let locked = false;
+let score = 0;
 
 // CREA 16 PEZZI
 for (let i = 0; i < 16; i++) {
@@ -98,8 +169,8 @@ for (let i = 0; i < 16; i++) {
     piece.style.left = (col * 25) + "%";
 
     piece.addEventListener("click", () => {
-        if (!piece.classList.contains("answered")) {
-            openQuestion(i, piece);
+        if (!piece.classList.contains("answered") && !locked) {
+            openQuestion(i);
         }
     });
 
@@ -107,46 +178,61 @@ for (let i = 0; i < 16; i++) {
 }
 
 // Apri domanda
-const box = document.getElementById("question-box");
-const qText = document.getElementById("question-text");
-const answerField = document.getElementById("answer-input");
-
-function openQuestion(i, piece) {
+function openQuestion(i) {
     selectedIndex = i;
-    qText.textContent = questions[i];
-    answerField.value = "";
+    qText.textContent = (i + 1) + ". " + questions[i].q;
+    feedback.textContent = "";
+    optionsBox.innerHTML = "";
+    cancelBtn.style.display = "inline-block";
+
+    questions[i].options.forEach((text, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "option-btn";
+        btn.textContent = String.fromCharCode(65 + idx) + ") " + text;
+        btn.addEventListener("click", () => checkAnswer(idx));
+        optionsBox.appendChild(btn);
+    });
+
     box.style.display = "block";
 }
 
 // Convalida risposta
-document.getElementById("confirm-btn").addEventListener("click", () => {
-    const user = answerField.value.trim().toLowerCase();
-    const correct = answers[selectedIndex].toLowerCase();
+function checkAnswer(chosen) {
+    if (locked) return;
+    locked = true;
+    cancelBtn.style.display = "none";
+
+    const q = questions[selectedIndex];
     const piece = document.querySelector(`.piece[data-index="${selectedIndex}"]`);
+    const buttons = optionsBox.querySelectorAll(".option-btn");
+    buttons.forEach(b => b.disabled = true);
+    buttons[q.answer].classList.add("correct");
 
     // Segna il pezzo come già risposto
     piece.classList.add("answered");
 
-    if (user === correct) {
+    if (chosen === q.answer) {
+        feedback.textContent = "✅ Corretto!";
         piece.classList.add("revealed");
         piece.style.backgroundPosition = piece.dataset.position;
         piece.style.backgroundColor = "transparent";
+        score++;
+        scoreEl.textContent = `Risposte corrette: ${score} / 16`;
     } else {
+        buttons[chosen].classList.add("wrong");
+        feedback.textContent = "❌ Sbagliato!";
         piece.style.opacity = "0.4"; // Mostra errore
     }
 
-    box.style.display = "none";
-});
+    setTimeout(() => {
+        box.style.display = "none";
+        locked = false;
+    }, 1500);
+}
 
-document.getElementById("cancel-btn").addEventListener("click", () => {
+cancelBtn.addEventListener("click", () => {
     box.style.display = "none";
 });
 </script>
 </body>
 </html>
-
-
-
-
-
-
