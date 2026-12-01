@@ -96,55 +96,58 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "Da dove deriva il nome \"dicembre\"?",
-      options: ["Dal latino decem: era il decimo mese del calendario romano", "Dal nome di un imperatore romano", "Da una divinità romana dell'inverno", "Dal latino dies, \"giorno\", per le giornate brevi"],
-      answer: 0 },
-    { q: "Intorno a quale data cade il solstizio d'inverno nell'emisfero boreale?",
-      options: ["1 dicembre", "13 dicembre", "21-22 dicembre", "31 dicembre"],
-      answer: 2 },
+    { q: "Quale imperatore romano tentò di ribattezzare dicembre \"Amazonius\"?",
+      options: ["Caligola", "Nerone", "Commodo", "Domiziano"],
+      },
+    { q: "Come si chiamava la festa romana di dicembre dedicata al dio Saturno?",
+      options: ["Lupercali", "Saturnali", "Floralia", "Vinalia"],
+      },
     { q: "Quale giornata internazionale si celebra il 1° dicembre?",
       options: ["Giornata mondiale dei diritti umani", "Giornata mondiale contro l'AIDS", "Giornata internazionale della montagna", "Giornata mondiale del suolo"],
-      answer: 1 },
+      },
     { q: "Quale pietra è tradizionalmente associata ai nati a dicembre?",
       options: ["Granato", "Ametista", "Turchese", "Opale"],
-      answer: 2 },
+      },
     { q: "Quali segni zodiacali cadono a dicembre?",
       options: ["Scorpione e Sagittario", "Sagittario e Capricorno", "Capricorno e Acquario", "Bilancia e Scorpione"],
-      answer: 1 },
-    { q: "In quale giorno si festeggia Santa Lucia?",
-      options: ["6 dicembre", "8 dicembre", "13 dicembre", "24 dicembre"],
-      answer: 2 },
+      },
+    { q: "Santa Lucia (13 dicembre) era originaria di quale città?",
+      options: ["Catania", "Bari", "Napoli", "Siracusa"],
+      },
     { q: "Perché i Premi Nobel vengono consegnati ogni anno il 10 dicembre?",
       options: ["È il giorno di nascita di Alfred Nobel", "È l'anniversario della morte di Alfred Nobel", "È la data della fondazione della Svezia", "È il giorno in cui fu inventata la dinamite"],
-      answer: 1 },
-    { q: "Il 7 dicembre 1941 il Giappone attaccò una base americana. Quale?",
-      options: ["Midway", "Guam", "Pearl Harbor", "Okinawa"],
-      answer: 2 },
+      },
+    { q: "Il 2 dicembre 1805 Napoleone vinse la cosiddetta \"battaglia dei tre imperatori\". Quale?",
+      options: ["Jena", "Austerlitz", "Wagram", "Marengo"],
+      },
     { q: "Chi realizzò il primo volo a motore controllato, il 17 dicembre 1903?",
       options: ["I fratelli Montgolfier", "I fratelli Wright", "Charles Lindbergh", "Alberto Santos-Dumont"],
-      answer: 1 },
+      },
     { q: "In quale anno, a dicembre, si dissolse ufficialmente l'Unione Sovietica?",
       options: ["1989", "1990", "1991", "1993"],
-      answer: 2 },
+      },
     { q: "Quanti giorni dura Hanukkah, la festa ebraica delle luci?",
       options: ["3", "7", "8", "12"],
-      answer: 2 },
+      },
     { q: "Cosa fu promulgato in Italia il 27 dicembre 1947?",
       options: ["Lo Statuto Albertino", "La Costituzione della Repubblica Italiana", "Il Codice civile", "Il Trattato di pace di Parigi"],
-      answer: 1 },
+      },
     { q: "La stella di Natale (Poinsettia) è originaria di quale Paese?",
       options: ["Messico", "Germania", "Cina", "Israele"],
-      answer: 0 },
-    { q: "Santo Stefano, festeggiato il 26 dicembre, è ricordato come:",
-      options: ["Il primo papa", "Il primo martire cristiano", "Il patrono dei viaggiatori", "Uno dei Re Magi"],
-      answer: 1 },
+      },
+    { q: "Il 12 dicembre 1901 Marconi ricevette il primo segnale radio transatlantico. Quale lettera in codice Morse?",
+      options: ["A", "M", "S", "O"],
+      },
     { q: "Chi raggiunse per primo il Polo Sud, il 14 dicembre 1911?",
       options: ["Robert Falcon Scott", "Ernest Shackleton", "Roald Amundsen", "Umberto Nobile"],
-      answer: 2 },
-    { q: "Il 7 dicembre, a Milano, si inaugura la stagione di quale teatro?",
-      options: ["Teatro San Carlo", "La Fenice", "Teatro alla Scala", "Teatro Regio"],
-      answer: 2 }
+      },
+    { q: "Myra, la città di cui fu vescovo San Nicola (6 dicembre), si trova oggi in quale Paese?",
+      options: ["Turchia", "Grecia", "Paesi Bassi", "Russia"],
+      }
 ];
+
+const _k = "3122032300131010";
+function _ok(i, c) { return (c * 3 + i * 5 + 1) % 4 === +_k[i]; }
 
 const container = document.getElementById("puzzle-container");
 const box = document.getElementById("question-box");
@@ -206,12 +209,12 @@ function checkAnswer(chosen) {
     const piece = document.querySelector(`.piece[data-index="${selectedIndex}"]`);
     const buttons = optionsBox.querySelectorAll(".option-btn");
     buttons.forEach(b => b.disabled = true);
-    buttons[q.answer].classList.add("correct");
+    buttons.forEach((b, idx) => { if (_ok(selectedIndex, idx)) b.classList.add("correct"); });
 
     // Segna il pezzo come già risposto
     piece.classList.add("answered");
 
-    if (chosen === q.answer) {
+    if (_ok(selectedIndex, chosen)) {
         feedback.textContent = "✅ Corretto!";
         piece.classList.add("revealed");
         piece.style.backgroundPosition = piece.dataset.position;
