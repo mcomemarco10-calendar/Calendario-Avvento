@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/film.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/man.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Michael Caine</h1>
+<h1>🧩 Puzzle Quiz: Star Wars e George Lucas</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,57 +96,57 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "Qual è il vero nome di Michael Caine?",
-      options: ["Michael Joseph White", "Maurice Joseph Micklewhite", "Maurice Michael Caine", "Thomas Maurice Mickle"]
+    { q: "In quale anno uscì nei cinema il primo \"Guerre stellari\"?",
+      options: ["1975", "1977", "1979", "1980"]
     },
-    { q: "Da dove prese il cognome d'arte \"Caine\"?",
-      options: ["Da Caino", "Dal film \"Citizen Kane\"", "Dal film \"L'ammutinamento del Caine\"", "Dal nome di una via di Londra"]
+    { q: "Quale film di George Lucas del 1973 fu un grande successo prima di Star Wars?",
+      options: ["Alien", "Lo squalo", "American Graffiti", "Il padrino"]
     },
-    { q: "Per quale film vinse il suo primo Oscar?",
-      options: ["Le regole della casa del sidro", "Rita, Rita, Rita", "Gli insospettabili", "Hannah e le sue sorelle"]
+    { q: "Chi ha composto la colonna sonora originale di Star Wars?",
+      options: ["Hans Zimmer", "Ennio Morricone", "Jerry Goldsmith", "John Williams"]
     },
-    { q: "Come si chiama l'agente segreto che interpreta in \"Ipcress\"?",
-      options: ["Harry Palmer", "Jason Bourne", "James Bond", "George Smiley"]
+    { q: "Chi è il padre di Luke Skywalker?",
+      options: ["Darth Vader", "Obi-Wan Kenobi", "Han Solo", "Palpatine"]
     },
-    { q: "In \"The Prestige\", che ruolo interpreta Michael Caine?",
-      options: ["Un mago", "Un ingegnere", "Il proprietario del teatro", "Un avvocato"]
+    { q: "Di che colore è la spada laser di Darth Vader?",
+      options: ["Blu", "Rossa", "Verde", "Viola"]
     },
-    { q: "In quale città italiana si svolge il colpo di \"Un colpo all'italiana\"?",
-      options: ["Milano", "Roma", "Torino", "Genova"]
+    { q: "Come si chiama il droide dorato che parla moltissime lingue?",
+      options: ["R2-D2", "BB-8", "C-3PO", "K-2SO"]
     },
-    { q: "Con quale attore condivide il record di nomination all'Oscar in ogni decennio dagli anni '60 agli anni 2000?",
-      options: ["Paul Newman", "Jack Nicholson", "Laurence Olivier", "Sean Connery"]
+    { q: "Su quale pianeta è cresciuto Luke Skywalker?",
+      options: ["Naboo", "Alderaan", "Dagobah", "Tatooine"]
     },
-    { q: "Quale è stato il suo ultimo film prima del ritiro nel 2023?",
-      options: ["Tenet", "Best Sellers", "Dunkirk", "The Great Escaper"]
+    { q: "Chi diresse \"L'Impero colpisce ancora\"?",
+      options: ["Irvin Kershner", "Richard Marquand", "Steven Spielberg", "George Lucas"]
     },
-    { q: "In quale anno fu nominato Sir dalla regina Elisabetta II?",
-      options: ["2000", "1983", "2015", "2021"]
+    { q: "Chi diresse \"I predatori dell'arca perduta\", ideato da George Lucas?",
+      options: ["Robert Zemeckis", "Steven Spielberg", "James Cameron", "Ridley Scott"]
     },
-    { q: "In quale conflitto combatté durante il servizio militare?",
-      options: ["Crisi di Suez", "Emergenza malese", "Guerra di Corea", "Guerra in Vietnam"]
+    { q: "Han Solo si vanta di aver fatto la rotta di Kessel in meno di quanti parsec?",
+      options: ["10", "14", "12", "20"]
     },
-    { q: "In quale città inglese è ambientato \"Carter\"?",
-      options: ["Cardiff", "Newcastle", "Edimburgo", "Glasgow"]
+    { q: "Qual è il pianeta natale dei Wookiee come Chewbacca?",
+      options: ["Endor", "Hoth", "Bespin", "Kashyyyk"]
     },
-    { q: "La moglie Shakira Baksh partecipò a Miss Mondo rappresentando quale Paese?",
-      options: ["India", "Singapore", "Regno Unito", "Guyana"]
+    { q: "Quanti anni ha Yoda quando muore in \"Il ritorno dello Jedi\"?",
+      options: ["900", "800", "1000", "500"]
     },
-    { q: "Quale attore di 007 era anche il suo co-protagonista in \"L'uomo che volle farsi re\"?",
-      options: ["Sean Connery", "Daniel Craig", "Pierce Brosnan", "Roger Moore"]
+    { q: "In quale anno uscì \"Episodio I - La minaccia fantasma\"?",
+      options: ["1997", "1999", "2001", "2002"]
     },
-    { q: "Nel remake di \"Sleuth\" Caine passa al ruolo che fu di Olivier. Chi interpreta il suo vecchio ruolo?",
-      options: ["Clive Owen", "Jude Law", "Ewan McGregor", "Daniel Craig"]
+    { q: "Come si chiama l'astronave di Han Solo?",
+      options: ["X-wing", "Slave I", "Millennium Falcon", "Star Destroyer"]
     },
-    { q: "Quale personaggio interpreta in \"Festa in casa Muppet\"?",
-      options: ["Il fantasma del Natale presente", "Il fantasma del Natale passato", "Ebenezer Scrooge", "Il fantasma del Natale futuro"]
+    { q: "Chi interpretava la principessa Leia?",
+      options: ["Natalie Portman", "Meryl Streep", "Sigourney Weaver", "Carrie Fisher"]
     },
-    { q: "Chi era la sua co-protagonista in \"Rita, Rita, Rita\"?",
-      options: ["Maggie Smith", "Judi Dench", "Helen Mirren", "Julie Walters"]
+    { q: "Quale arma usa tipicamente Chewbacca?",
+      options: ["Bowcaster", "Blaster", "Spada laser", "Vibrolancia"]
     }
 ];
 
-const _k = "0000002110211111";
+const _k = "0000000000000000";
 function _ok(i, c) { return (c * 3 + i * 5 + 1) % 4 === +_k[i]; }
 
 const container = document.getElementById("puzzle-container");
