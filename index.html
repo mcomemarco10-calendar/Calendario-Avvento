@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/man.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/film.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Star Wars e George Lucas</h1>
+<h1>🧩 Puzzle Quiz: Wall Street</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "In quale anno uscì nei cinema il primo \"Guerre stellari\"?",
-      options: ["1975", "1977", "1979", "1980"]
+    { q: "Da dove deriva il nome \"Wall Street\"?",
+      options: ["Dal cognome di un banchiere", "Da una palizzata difensiva", "Dal muro della Banca", "Dal nome di una chiesa"]
     },
-    { q: "Quale film di George Lucas del 1973 fu un grande successo prima di Star Wars?",
-      options: ["Alien", "Lo squalo", "American Graffiti", "Il padrino"]
+    { q: "In quale anno avvenne il grande crollo di Wall Street che diede inizio alla Grande Depressione?",
+      options: ["1923", "1933", "1929", "1919"]
     },
-    { q: "Chi ha composto la colonna sonora originale di Star Wars?",
-      options: ["Hans Zimmer", "Ennio Morricone", "Jerry Goldsmith", "John Williams"]
+    { q: "Quale presidente americano giurò nel 1789 su Wall Street?",
+      options: ["Thomas Jefferson", "John Adams", "Abraham Lincoln", "George Washington"]
     },
-    { q: "Chi è il padre di Luke Skywalker?",
-      options: ["Darth Vader", "Obi-Wan Kenobi", "Han Solo", "Palpatine"]
+    { q: "Chi è l'autore della statua del Toro di Wall Street?",
+      options: ["Arturo Di Modica", "Fernando Botero", "Jeff Koons", "Kristen Visbal"]
     },
-    { q: "Di che colore è la spada laser di Darth Vader?",
-      options: ["Blu", "Rossa", "Verde", "Viola"]
+    { q: "A che ora apre le contrattazioni la Borsa di New York?",
+      options: ["9:00", "9:30", "10:00", "10:30"]
     },
-    { q: "Come si chiama il droide dorato che parla moltissime lingue?",
-      options: ["R2-D2", "BB-8", "C-3PO", "K-2SO"]
+    { q: "Che cosa si suona alla Borsa di New York per segnare l'apertura e la chiusura delle contrattazioni?",
+      options: ["Un gong", "Una sirena", "Una campana", "Un fischietto"]
     },
-    { q: "Su quale pianeta è cresciuto Luke Skywalker?",
-      options: ["Naboo", "Alderaan", "Dagobah", "Tatooine"]
+    { q: "Quale banca d'investimento fallì nel settembre 2008, scatenando la crisi finanziaria?",
+      options: ["Goldman Sachs", "Morgan Stanley", "JP Morgan", "Lehman Brothers"]
     },
-    { q: "Chi diresse \"L'Impero colpisce ancora\"?",
-      options: ["Irvin Kershner", "Richard Marquand", "Steven Spielberg", "George Lucas"]
+    { q: "In quale quartiere di New York si trova Wall Street?",
+      options: ["Manhattan", "Brooklyn", "Queens", "Bronx"]
     },
-    { q: "Chi diresse \"I predatori dell'arca perduta\", ideato da George Lucas?",
-      options: ["Robert Zemeckis", "Steven Spielberg", "James Cameron", "Ridley Scott"]
+    { q: "Chi ha diretto il film \"Wall Street\" del 1987?",
+      options: ["Martin Scorsese", "Oliver Stone", "Brian De Palma", "Sidney Lumet"]
     },
-    { q: "Han Solo si vanta di aver fatto la rotta di Kessel in meno di quanti parsec?",
-      options: ["10", "14", "12", "20"]
+    { q: "Chi interpreta Gordon Gekko in \"Wall Street\"?",
+      options: ["Al Pacino", "Robert De Niro", "Michael Douglas", "Jack Nicholson"]
     },
-    { q: "Qual è il pianeta natale dei Wookiee come Chewbacca?",
-      options: ["Endor", "Hoth", "Bespin", "Kashyyyk"]
+    { q: "Quale frase celebre pronuncia Gordon Gekko?",
+      options: ["Il tempo è denaro", "Chi rischia vince", "Compra basso, vendi alto", "L'avidità è un bene"]
     },
-    { q: "Quanti anni ha Yoda quando muore in \"Il ritorno dello Jedi\"?",
-      options: ["900", "800", "1000", "500"]
+    { q: "Chi interpreta il giovane Bud Fox in \"Wall Street\"?",
+      options: ["Charlie Sheen", "Tom Cruise", "Michael J. Fox", "Matthew Broderick"]
     },
-    { q: "In quale anno uscì \"Episodio I - La minaccia fantasma\"?",
-      options: ["1997", "1999", "2001", "2002"]
+    { q: "Come si intitola il seguito del 2010 di \"Wall Street\"?",
+      options: ["Wall Street - Il ritorno di Gekko", "Wall Street - Il denaro non dorme mai", "Wall Street - La resa dei conti", "Wall Street - Avidità senza fine"]
     },
-    { q: "Come si chiama l'astronave di Han Solo?",
-      options: ["X-wing", "Slave I", "Millennium Falcon", "Star Destroyer"]
+    { q: "In \"The Wolf of Wall Street\", chi interpreta Donnie Azoff, il socio di Jordan Belfort?",
+      options: ["Seth Rogen", "Jack Black", "Jonah Hill", "Zach Galifianakis"]
     },
-    { q: "Chi interpretava la principessa Leia?",
-      options: ["Natalie Portman", "Meryl Streep", "Sigourney Weaver", "Carrie Fisher"]
+    { q: "Chi interpreta Jordan Belfort in \"The Wolf of Wall Street\" (2013)?",
+      options: ["Matt Damon", "Brad Pitt", "Matthew McConaughey", "Leonardo DiCaprio"]
     },
-    { q: "Quale arma usa tipicamente Chewbacca?",
-      options: ["Bowcaster", "Blaster", "Spada laser", "Vibrolancia"]
+    { q: "Quale film del 2015 racconta chi scommise contro i mutui subprime prima della crisi?",
+      options: ["La grande scommessa", "Margin Call", "Too Big to Fail", "Inside Job"]
     }
 ];
 
