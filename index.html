@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/leo.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/emma.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Wall Street</h1>
+<h1>🧩 Puzzle Quiz: Il sabato</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "Da dove deriva il nome \"Wall Street\"?",
-      options: ["Dal cognome di un banchiere", "Da una palizzata difensiva", "Dal muro della Banca", "Dal nome di una chiesa"]
+    { q: "Da quale parola deriva il nome italiano \"sabato\"?",
+      options: ["Dal latino sabulum", "Dall'ebraico shabbat", "Dal dio Saturno", "Dal greco sabbaton"]
     },
-    { q: "In quale anno avvenne il grande crollo di Wall Street che diede inizio alla Grande Depressione?",
-      options: ["1926", "1936", "1929", "1919"]
+    { q: "Chi conduce \"C'è posta per te\"?",
+      options: ["Barbara D'Urso", "Antonella Clerici", "Maria De Filippi", "Mara Venier"]
     },
-    { q: "Quale presidente americano giurò nel 1789 su Wall Street?",
-      options: ["Thomas Jefferson", "John Adams", "Abraham Lincoln", "George Washington"]
+    { q: "In quale film del 1985 cinque studenti passano un intero sabato in punizione a scuola?",
+      options: ["Una pazza giornata di vacanza", "Sixteen Candles", "St. Elmo's Fire", "The Breakfast Club"]
     },
-    { q: "Chi è l'autore della statua del Toro di Wall Street?",
-      options: ["Arturo Di Modica", "Fernando Botero", "Jeff Koons", "Kristen Visbal"]
+    { q: "Chi conduce \"Ballando con le stelle\"?",
+      options: ["Milly Carlucci", "Carlo Conti", "Antonella Clerici", "Simona Ventura"]
     },
-    { q: "A che ora apre le contrattazioni la Borsa di New York?",
-      options: ["9:00", "9:30", "10:00", "10:30"]
+    { q: "Come chiamavano il sabato gli antichi Romani?",
+      options: ["Dies Solis", "Dies Saturni", "Dies Iovis", "Dies Veneris"]
     },
-    { q: "Che cosa si suona alla Borsa di New York per segnare l'apertura e la chiusura delle contrattazioni?",
-      options: ["Un gong", "Una sirena", "Una campana", "Un fischietto"]
+    { q: "Chi canta \"Un sabato italiano\"?",
+      options: ["Vasco Rossi", "Luca Carboni", "Sergio Caputo", "Raf"]
     },
-    { q: "Quale banca d'investimento fallì nel settembre 2008, scatenando la crisi finanziaria?",
-      options: ["Goldman Sachs", "Morgan Stanley", "JP Morgan", "Lehman Brothers"]
+    { q: "Chi conduce \"Verissimo\"?",
+      options: ["Barbara D'Urso", "Mara Venier", "Caterina Balivo", "Silvia Toffanin"]
     },
-    { q: "In quale quartiere di New York si trova Wall Street?",
-      options: ["Manhattan", "Brooklyn", "Queens", "Bronx"]
+    { q: "Quale chiesa cristiana osserva il sabato come giorno di riposo?",
+      options: ["Avventisti del Settimo Giorno", "Chiesa anglicana", "Chiesa luterana", "Chiesa ortodossa"]
     },
-    { q: "Chi ha diretto il film \"Wall Street\" del 1987?",
-      options: ["Martin Scorsese", "Oliver Stone", "Brian De Palma", "Sidney Lumet"]
+    { q: "Cosa si intendeva con \"sabato inglese\"?",
+      options: ["Un sabato di festa nazionale", "Il sabato con la mezza giornata lavorativa", "Il sabato dedicato alla famiglia reale", "Il sabato delle partite di calcio"]
     },
-    { q: "Chi interpreta Gordon Gekko in \"Wall Street\"?",
-      options: ["Al Pacino", "Robert De Niro", "Michael Douglas", "Jack Nicholson"]
+    { q: "Chi scrisse la poesia \"Il sabato del villaggio\"?",
+      options: ["Giovanni Pascoli", "Giosuè Carducci", "Giacomo Leopardi", "Alessandro Manzoni"]
     },
-    { q: "Quale frase celebre pronuncia Gordon Gekko?",
-      options: ["Il tempo è denaro", "Chi rischia vince", "Compra basso, vendi alto", "L'avidità è un bene"]
+    { q: "Chi è l'autore della commedia \"Sabato, domenica e lunedì\"?",
+      options: ["Luigi Pirandello", "Dario Fo", "Carlo Goldoni", "Eduardo De Filippo"]
     },
-    { q: "Chi interpreta il giovane Bud Fox in \"Wall Street\"?",
-      options: ["Charlie Sheen", "Tom Cruise", "Michael J. Fox", "Matthew Broderick"]
+    { q: "Quale film con John Belushi e Dan Aykroyd nacque da uno sketch del \"Saturday Night Live\"?",
+      options: ["The Blues Brothers", "Ghostbusters", "Animal House", "Una poltrona per due"]
     },
-    { q: "Come si intitola il seguito del 2010 di \"Wall Street\"?",
-      options: ["Wall Street - Il ritorno di Gekko", "Wall Street - Il denaro non dorme mai", "Wall Street - La resa dei conti", "Wall Street - Avidità senza fine"]
+    { q: "Come si chiama il personaggio di John Travolta in \"La febbre del sabato sera\"?",
+      options: ["Danny Zuko", "Tony Manero", "Vincent Vega", "Johnny Castle"]
     },
-    { q: "In \"The Wolf of Wall Street\", chi interpreta Donnie Azoff, il socio di Jordan Belfort?",
-      options: ["Seth Rogen", "Jack Black", "Jonah Hill", "Zach Galifianakis"]
+    { q: "Quale gruppo firmò le canzoni più famose della colonna sonora di \"La febbre del sabato sera\"?",
+      options: ["ABBA", "Village People", "Bee Gees", "Earth, Wind & Fire"]
     },
-    { q: "Chi interpreta Jordan Belfort in \"The Wolf of Wall Street\" (2013)?",
-      options: ["Matt Damon", "Brad Pitt", "Matthew McConaughey", "Leonardo DiCaprio"]
+    { q: "In quale anno debuttò il programma TV americano \"Saturday Night Live\"?",
+      options: ["1969", "1981", "1985", "1975"]
     },
-    { q: "Quale film del 2015 racconta chi scommise contro i mutui subprime prima della crisi?",
-      options: ["La grande scommessa", "Margin Call", "Too Big to Fail", "Inside Job"]
+    { q: "In Inghilterra, a che ora si giocano tradizionalmente le partite di calcio del sabato pomeriggio?",
+      options: ["15:00", "13:00", "17:00", "19:00"]
     }
 ];
 
