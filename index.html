@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/emma.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/vin.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Il sabato</h1>
+<h1>🧩 Puzzle Quiz: Motori e F1</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "Da quale parola deriva il nome italiano \"sabato\"?",
-      options: ["Dal latino sabulum", "Dall'ebraico shabbat", "Dal dio Saturno", "Dal greco sabbaton"]
+    { q: "Di quale nazionalità era Ayrton Senna?",
+      options: ["Argentina", "Brasiliana", "Portoghese", "Spagnola"]
     },
-    { q: "Chi conduce \"C'è posta per te\"?",
-      options: ["Barbara D'Urso", "Antonella Clerici", "Maria De Filippi", "Mara Venier"]
+    { q: "Quale pilota spagnolo ha vinto due Mondiali di F1?",
+      options: ["Carlos Sainz", "Pedro de la Rosa", "Fernando Alonso", "Marc Gené"]
     },
-    { q: "In quale film del 1985 cinque studenti passano un intero sabato in punizione a scuola?",
-      options: ["Una pazza giornata di vacanza", "Sixteen Candles", "St. Elmo's Fire", "The Breakfast Club"]
+    { q: "Quanti titoli mondiali di Formula 1 ha vinto Michael Schumacher?",
+      options: ["6", "5", "8", "7"]
     },
-    { q: "Chi conduce \"Ballando con le stelle\"?",
-      options: ["Milly Carlucci", "Carlo Conti", "Antonella Clerici", "Simona Ventura"]
+    { q: "Con quale scuderia Michael Schumacher vinse cinque Mondiali di fila, dal 2000 al 2004?",
+      options: ["Ferrari", "Benetton", "Mercedes", "Jordan"]
     },
-    { q: "Come chiamavano il sabato gli antichi Romani?",
-      options: ["Dies Solis", "Dies Saturni", "Dies Iovis", "Dies Veneris"]
+    { q: "Con quale soprannome è conosciuto l'autodromo di Monza?",
+      options: ["La Pista Magica", "Il Tempio della Velocità", "Il Circuito dei Campioni", "La Casa del Cavallino"]
     },
-    { q: "Chi canta \"Un sabato italiano\"?",
-      options: ["Vasco Rossi", "Luca Carboni", "Sergio Caputo", "Raf"]
+    { q: "In quale città ha sede la Ferrari?",
+      options: ["Modena", "Bologna", "Maranello", "Imola"]
     },
-    { q: "Chi conduce \"Verissimo\"?",
-      options: ["Barbara D'Urso", "Mara Venier", "Caterina Balivo", "Silvia Toffanin"]
+    { q: "Quale pilota finlandese vinse il Mondiale di F1 con la Ferrari?",
+      options: ["Mika Häkkinen", "Valtteri Bottas", "Heikki Kovalainen", "Kimi Räikkönen"]
     },
-    { q: "Quale chiesa cristiana osserva il sabato come giorno di riposo?",
-      options: ["Avventisti del Settimo Giorno", "Chiesa anglicana", "Chiesa luterana", "Chiesa ortodossa"]
+    { q: "Quale animale è il simbolo della Lamborghini?",
+      options: ["Il toro", "Il leone", "Il cavallo", "L'aquila"]
     },
-    { q: "Cosa si intendeva con \"sabato inglese\"?",
-      options: ["Un sabato di festa nazionale", "Il sabato con la mezza giornata lavorativa", "Il sabato dedicato alla famiglia reale", "Il sabato delle partite di calcio"]
+    { q: "Cosa indica la bandiera rossa durante una gara di Formula 1?",
+      options: ["Fine della gara", "Gara sospesa", "Pista bagnata", "Ultimo giro"]
     },
-    { q: "Chi scrisse la poesia \"Il sabato del villaggio\"?",
-      options: ["Giovanni Pascoli", "Giosuè Carducci", "Giacomo Leopardi", "Alessandro Manzoni"]
+    { q: "Cosa indica la bandiera a scacchi?",
+      options: ["La partenza", "Un pericolo in pista", "La fine della gara", "Il pit stop obbligatorio"]
     },
-    { q: "Chi è l'autore della commedia \"Sabato, domenica e lunedì\"?",
-      options: ["Luigi Pirandello", "Dario Fo", "Carlo Goldoni", "Eduardo De Filippo"]
+    { q: "Quale scuderia di F1 è soprannominata \"le Frecce d'Argento\"?",
+      options: ["McLaren", "Williams", "Red Bull", "Mercedes"]
     },
-    { q: "Quale film con John Belushi e Dan Aykroyd nacque da uno sketch del \"Saturday Night Live\"?",
-      options: ["The Blues Brothers", "Ghostbusters", "Animal House", "Una poltrona per due"]
+    { q: "Quale pilota tedesco vinse quattro Mondiali consecutivi con la Red Bull?",
+      options: ["Sebastian Vettel", "Nico Rosberg", "Nico Hülkenberg", "Ralf Schumacher"]
     },
-    { q: "Come si chiama il personaggio di John Travolta in \"La febbre del sabato sera\"?",
-      options: ["Danny Zuko", "Tony Manero", "Vincent Vega", "Johnny Castle"]
+    { q: "In quale Paese si corre la 24 Ore di Le Mans?",
+      options: ["Belgio", "Francia", "Svizzera", "Principato di Monaco"]
     },
-    { q: "Quale gruppo firmò le canzoni più famose della colonna sonora di \"La febbre del sabato sera\"?",
-      options: ["ABBA", "Village People", "Bee Gees", "Earth, Wind & Fire"]
+    { q: "Con quale scuderia corre Lewis Hamilton dal 2025?",
+      options: ["Mercedes", "McLaren", "Ferrari", "Aston Martin"]
     },
-    { q: "In quale anno debuttò il programma TV americano \"Saturday Night Live\"?",
-      options: ["1969", "1981", "1985", "1975"]
+    { q: "Quale numero di gara è legato a Valentino Rossi?",
+      options: ["93", "27", "99", "46"]
     },
-    { q: "In Inghilterra, a che ora si giocano tradizionalmente le partite di calcio del sabato pomeriggio?",
-      options: ["15:00", "13:00", "17:00", "19:00"]
+    { q: "In quale regione si trova il circuito del Mugello?",
+      options: ["Toscana", "Emilia Romagna", "Lombardia", "Umbria"]
     }
 ];
 
