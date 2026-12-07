@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/vin.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/M.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Motori e F1</h1>
+<h1>🧩 Puzzle Quiz: Milano e la Prima della Scala</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "Di quale nazionalità era Ayrton Senna?",
-      options: ["Argentina", "Brasiliana", "Portoghese", "Spagnola"]
+    { q: "Quale direttore lascia la guida musicale della Scala dopo 12 inaugurazioni?",
+      options: ["Riccardo Muti", "Riccardo Chailly", "Daniel Barenboim", "Claudio Abbado"]
     },
-    { q: "Quale pilota spagnolo ha vinto due Mondiali di F1?",
-      options: ["Carlos Sainz", "Pedro de la Rosa", "Fernando Alonso", "Marc Gené"]
+    { q: "Come si chiamano gli spettatori della galleria della Scala, famosi per applausi e fischi senza pietà?",
+      options: ["Palchettisti", "Platealisti", "Loggionisti", "Abbonati"]
     },
-    { q: "Quanti titoli mondiali di Formula 1 ha vinto Michael Schumacher?",
-      options: ["6", "5", "8", "7"]
+    { q: "Quale opera di Verdi debuttò in prima assoluta alla Scala nel 1842?",
+      options: ["Aida", "Rigoletto", "La traviata", "Nabucco"]
     },
-    { q: "Con quale scuderia Michael Schumacher vinse cinque Mondiali di fila, dal 2000 al 2004?",
-      options: ["Ferrari", "Benetton", "Mercedes", "Jordan"]
+    { q: "Perché la stagione della Scala si inaugura il 7 dicembre?",
+      options: ["È Sant'Ambrogio", "È l'anniversario dell'apertura del teatro", "È il giorno di nascita di Verdi", "È il giorno della fondazione di Milano"]
     },
-    { q: "Con quale soprannome è conosciuto l'autodromo di Monza?",
-      options: ["La Pista Magica", "Il Tempio della Velocità", "Il Circuito dei Campioni", "La Casa del Cavallino"]
+    { q: "Quale architetto progettò il Teatro alla Scala?",
+      options: ["Luigi Vanvitelli", "Giuseppe Piermarini", "Antonio Canova", "Gae Aulenti"]
     },
-    { q: "In quale città ha sede la Ferrari?",
-      options: ["Modena", "Bologna", "Maranello", "Imola"]
+    { q: "In quale anno fu inaugurato il Teatro alla Scala?",
+      options: ["1748", "1798", "1778", "1815"]
     },
-    { q: "Quale pilota finlandese vinse il Mondiale di F1 con la Ferrari?",
-      options: ["Mika Häkkinen", "Valtteri Bottas", "Heikki Kovalainen", "Kimi Räikkönen"]
+    { q: "Da dove deriva il nome \"Scala\" del teatro?",
+      options: ["Dalla scalinata d'ingresso", "Dalla famiglia Della Scala", "Da una scala musicale", "Dalla chiesa di Santa Maria alla Scala"]
     },
-    { q: "Quale animale è il simbolo della Lamborghini?",
-      options: ["Il toro", "Il leone", "Il cavallo", "L'aquila"]
+    { q: "Quale celebre soprano fu protagonista di molte inaugurazioni della Scala negli anni '50?",
+      options: ["Maria Callas", "Renata Tebaldi", "Katia Ricciarelli", "Montserrat Caballé"]
     },
-    { q: "Cosa indica la bandiera rossa durante una gara di Formula 1?",
-      options: ["Fine della gara", "Gara sospesa", "Pista bagnata", "Ultimo giro"]
+    { q: "Quale signore di Milano diede avvio alla costruzione del Duomo?",
+      options: ["Ludovico il Moro", "Gian Galeazzo Visconti", "Francesco Sforza", "Carlo Borromeo"]
     },
-    { q: "Cosa indica la bandiera a scacchi?",
-      options: ["La partenza", "Un pericolo in pista", "La fine della gara", "Il pit stop obbligatorio"]
+    { q: "Quale duca di Milano commissionò a Leonardo il Cenacolo?",
+      options: ["Francesco Sforza", "Galeazzo Maria Sforza", "Ludovico il Moro", "Gian Galeazzo Visconti"]
     },
-    { q: "Quale scuderia di F1 è soprannominata \"le Frecce d'Argento\"?",
-      options: ["McLaren", "Williams", "Red Bull", "Mercedes"]
+    { q: "Quale architetto progettò la Galleria Vittorio Emanuele II?",
+      options: ["Giuseppe Piermarini", "Luigi Cagnola", "Carlo Amati", "Giuseppe Mengoni"]
     },
-    { q: "Quale pilota tedesco vinse quattro Mondiali consecutivi con la Red Bull?",
-      options: ["Sebastian Vettel", "Nico Rosberg", "Nico Hülkenberg", "Ralf Schumacher"]
+    { q: "Quale grattacielo milanese è stato a lungo sede della Regione Lombardia?",
+      options: ["Grattacielo Pirelli", "Torre Velasca", "Torre Unicredit", "Bosco Verticale"]
     },
-    { q: "In quale Paese si corre la 24 Ore di Le Mans?",
-      options: ["Belgio", "Francia", "Svizzera", "Principato di Monaco"]
+    { q: "Come si chiama il piatto invernale milanese a base di verza e maiale?",
+      options: ["Busecca", "Cassoeula", "Mondeghili", "Rostin negaa"]
     },
-    { q: "Con quale scuderia corre Lewis Hamilton dal 2025?",
-      options: ["Mercedes", "McLaren", "Ferrari", "Aston Martin"]
+    { q: "Come si chiama la tradizionale fiera di Sant'Ambrogio intorno al Castello Sforzesco?",
+      options: ["Mercatino dell'Antiquariato", "Mercatone dell'Antiquariato", "Oh bej! Oh bej!", "Festa del Patrono"]
     },
-    { q: "Quale numero di gara è legato a Valentino Rossi?",
-      options: ["93", "27", "99", "46"]
+    { q: "Chi progettò la Torre Velasca, con la sua caratteristica forma a fungo?",
+      options: ["Gio Ponti", "Renzo Piano", "Aldo Rossi", "Studio BBPR"]
     },
-    { q: "In quale regione si trova il circuito del Mugello?",
-      options: ["Toscana", "Emilia Romagna", "Lombardia", "Umbria"]
+    { q: "In quale stadio si è svolta la cerimonia di apertura delle Olimpiadi invernali Milano Cortina?",
+      options: ["San Siro", "Arena di Verona", "Unipol Forum", "Arena Civica"]
     }
 ];
 
