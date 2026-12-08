@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/M.webp");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/film.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Milano e la Prima della Scala</h1>
+<h1>🧩 Puzzle Quiz: Maria</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "Quale direttore lascia la guida musicale della Scala dopo 12 inaugurazioni?",
-      options: ["Riccardo Muti", "Riccardo Chailly", "Daniel Barenboim", "Claudio Abbado"]
+    { q: "Cosa celebra la festa dell'Immacolata Concezione dell'8 dicembre?",
+      options: ["Il concepimento di Gesù", "Il concepimento di Maria senza peccato originale", "L'annuncio dell'angelo a Maria", "La nascita di Maria"]
     },
-    { q: "Come si chiamano gli spettatori della galleria della Scala, famosi per applausi e fischi senza pietà?",
-      options: ["Palchettisti", "Platealisti", "Loggionisti", "Abbonati"]
+    { q: "Di quale re di Francia fu moglie Maria Antonietta?",
+      options: ["Luigi XIV", "Luigi XV", "Luigi XVI", "Napoleone III"]
     },
-    { q: "Quale opera di Verdi debuttò in prima assoluta alla Scala nel 1842?",
-      options: ["Aida", "Rigoletto", "La traviata", "Nabucco"]
+    { q: "Quale festa mariana si celebra il 15 agosto?",
+      options: ["Annunciazione", "Natività di Maria", "Presentazione al Tempio", "Assunzione"]
     },
-    { q: "Perché la stagione della Scala si inaugura il 7 dicembre?",
-      options: ["È Sant'Ambrogio", "È l'anniversario dell'apertura del teatro", "È il giorno di nascita di Verdi", "È il giorno della fondazione di Milano"]
+    { q: "A chi apparve la Madonna a Lourdes nel 1858?",
+      options: ["Bernadette Soubirous", "Lucia dos Santos", "Caterina Labouré", "Giacinta Marto"]
     },
-    { q: "Quale architetto progettò il Teatro alla Scala?",
-      options: ["Luigi Vanvitelli", "Giuseppe Piermarini", "Antonio Canova", "Gae Aulenti"]
+    { q: "In quale Paese si trova il santuario di Fatima?",
+      options: ["Spagna", "Portogallo", "Francia", "Brasile"]
     },
-    { q: "In quale anno fu inaugurato il Teatro alla Scala?",
-      options: ["1748", "1798", "1778", "1818"]
+    { q: "Quale regina fece giustiziare Maria Stuarda nel 1587?",
+      options: ["Maria Tudor", "Anna Bolena", "Elisabetta I", "Caterina de' Medici"]
     },
-    { q: "Da dove deriva il nome \"Scala\" del teatro?",
-      options: ["Dalla scalinata d'ingresso", "Dalla famiglia Della Scala", "Da una scala musicale", "Dalla chiesa di Santa Maria alla Scala"]
+    { q: "In quale città nacque il soprano Maria Callas?",
+      options: ["Atene", "Milano", "Parigi", "New York"]
     },
-    { q: "Quale celebre soprano fu protagonista di molte inaugurazioni della Scala negli anni '50?",
-      options: ["Maria Callas", "Renata Tebaldi", "Katia Ricciarelli", "Montserrat Caballé"]
+    { q: "Quale compositore scrisse una celebre \"Ave Maria\" sopra un preludio di Bach?",
+      options: ["Charles Gounod", "Franz Schubert", "Giuseppe Verdi", "Wolfgang Amadeus Mozart"]
     },
-    { q: "Quale signore di Milano diede avvio alla costruzione del Duomo?",
-      options: ["Ludovico il Moro", "Gian Galeazzo Visconti", "Francesco Sforza", "Carlo Borromeo"]
+    { q: "Come si chiamava \"Amici di Maria De Filippi\" nelle prime edizioni?",
+      options: ["Amici di sera", "Saranno famosi", "Fame Academy", "Talent Italia"]
     },
-    { q: "Quale duca di Milano commissionò a Leonardo il Cenacolo?",
-      options: ["Francesco Sforza", "Galeazzo Maria Sforza", "Ludovico il Moro", "Gian Galeazzo Visconti"]
+    { q: "Chi era il marito di Maria De Filippi?",
+      options: ["Pippo Baudo", "Mike Bongiorno", "Maurizio Costanzo", "Gerry Scotti"]
     },
-    { q: "Quale architetto progettò la Galleria Vittorio Emanuele II?",
-      options: ["Giuseppe Piermarini", "Luigi Cagnola", "Carlo Amati", "Giuseppe Mengoni"]
+    { q: "In quale film Maria Grazia Cucinotta recitò accanto a Massimo Troisi?",
+      options: ["Ricomincio da tre", "Non ci resta che piangere", "Le vie del Signore sono finite", "Il postino"]
     },
-    { q: "Quale grattacielo milanese è stato a lungo sede della Regione Lombardia?",
-      options: ["Grattacielo Pirelli", "Torre Velasca", "Torre Unicredit", "Bosco Verticale"]
+    { q: "Chi interpretò Mary Poppins nel film del 1964?",
+      options: ["Julie Andrews", "Audrey Hepburn", "Emily Blunt", "Mary Martin"]
     },
-    { q: "Come si chiama il piatto invernale milanese a base di verza e maiale?",
-      options: ["Orecchio d'Elefante", "Cassoeula", "Mondeghili", "Rostin negaa"]
+    { q: "A quale regina inglese si riferisce il soprannome \"Bloody Mary\"?",
+      options: ["Maria Stuarda", "Maria I Tudor", "Maria II Stuart", "Maria di Teck"]
     },
-    { q: "Come si chiama la tradizionale fiera di Sant'Ambrogio intorno al Castello Sforzesco?",
-      options: ["Mercatino dell'Antiquariato", "Mercatone dell'Antiquariato", "Oh bej! Oh bej!", "Festa del Patrono"]
+    { q: "Quale Maria ideò un metodo educativo famoso in tutto il mondo?",
+      options: ["Maria Gaetana Agnesi", "Maria Boschetti Alberti", "Maria Montessori", "Maria Bellonci"]
     },
-    { q: "Chi progettò la Torre Velasca, con la sua caratteristica forma a fungo?",
-      options: ["Gio Ponti", "Renzo Piano", "Aldo Rossi", "Studio BBPR"]
+    { q: "Quanti premi Nobel vinse Marie Curie, nata Maria Skłodowska?",
+      options: ["1", "3", "4", "2"]
     },
-    { q: "In quale stadio si è svolta la cerimonia di apertura delle Olimpiadi invernali Milano Cortina?",
-      options: ["San Siro", "Arena di Verona", "Unipol Forum", "Arena Civica"]
+    { q: "In quale musical si canta la celebre canzone \"Maria\"?",
+      options: ["West Side Story", "Grease", "Cats", "Il fantasma dell'Opera"]
     }
 ];
 
