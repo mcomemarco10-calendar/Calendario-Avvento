@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/w.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/film.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Padel</h1>
+<h1>🧩 Puzzle Quiz: Cucina e MasterChef</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "In quale Paese è nato il padel, alla fine degli anni '60?",
-      options: ["Spagna", "Messico", "Argentina", "Brasile"]
+    { q: "Chi ha vinto la prima edizione di MasterChef Italia, nel 2011?",
+      options: ["Tiziana Stefanelli", "Spyros Theodoridis", "Stefano Callegaro", "Valerio Braschi"]
     },
-    { q: "Il padel unisce elementi del tennis e di quale altro sport giocato con le pareti?",
-      options: ["Badminton", "Ping pong", "Squash", "Pallamano"]
+    { q: "Quale di questi chef NON fa parte della giuria attuale di MasterChef Italia?",
+      options: ["Bruno Barbieri", "Antonino Cannavacciuolo", "Carlo Cracco", "Giorgio Locatelli"]
     },
-    { q: "In quale Paese europeo il padel è più diffuso e popolare?",
-      options: ["Francia", "Germania", "Inghilterra", "Spagna"]
+    { q: "Con quale farina si preparano i pizzoccheri della Valtellina?",
+      options: ["Farina di castagne", "Farina di mais", "Semola di grano duro", "Farina di grano saraceno"]
     },
-    { q: "Si può colpire la palla dopo che ha rimbalzato sulle pareti?",
-      options: ["Sì, dopo che ha toccato terra nel proprio campo", "No, mai", "Solo durante il servizio", "Solo nel tie-break"]
+    { q: "Quale degli attuali giudici è presente fin dalla prima edizione?",
+      options: ["Bruno Barbieri", "Antonino Cannavacciuolo", "Giorgio Locatelli", "Nessuno dei tre"]
     },
-    { q: "Come si gioca ufficialmente a padel?",
-      options: ["Solo in singolo", "Sempre in doppio", "Sia in singolo che in doppio", "In squadre da tre"]
+    { q: "Secondo la tradizione, contesa con Modena, in quale città sono nati i tortellini?",
+      options: ["Parma", "Bologna", "Ferrara", "Reggio Emilia"]
     },
-    { q: "Come si esegue il servizio nel padel?",
-      options: ["Dall'alto, come nel tennis", "Lanciando la palla contro la parete", "Dal basso, dopo un rimbalzo", "Al volo, senza far rimbalzare la palla"]
+    { q: "Quale ex giudice era famoso per la frase \"Vuoi che muoro?\"",
+      options: ["Carlo Cracco", "Bruno Barbieri", "Joe Bastianich", "Antonia Klugmann"]
     },
-    { q: "Come funziona il conteggio dei punti in un game?",
-      options: ["Come nel ping pong, fino a 11", "Come nella pallavolo, fino a 25", "Come nel badminton, fino a 21", "Come nel tennis: 15, 30, 40, game"]
+    { q: "Come si chiama la prova in cui i concorrenti scoprono gli ingredienti nascosti sotto una scatola?",
+      options: ["Invention Test", "Pressure Test", "Skill Test", "Mystery Box"]
     },
-    { q: "Da cosa è circondato un campo da padel?",
-      options: ["Da pareti e rete metallica", "Solo da una rete al centro", "Solo da righe a terra", "Da una siepe"]
+    { q: "Cos'è la \"bagna càuda\" piemontese?",
+      options: ["Una salsa calda di aglio, acciughe e olio", "Un brodo di carne con i bolliti", "Un dolce al cioccolato e nocciole", "Una fonduta di formaggio"]
     },
-    { q: "Com'è fatta la racchetta da padel?",
-      options: ["Ha le corde come quella da tennis", "È piena, senza corde e con dei fori", "È di legno senza fori", "Ha le corde solo al centro"]
+    { q: "Quale ingrediente NON va nella carbonara tradizionale?",
+      options: ["Guanciale", "Panna", "Pecorino romano", "Pepe nero"]
     },
-    { q: "Cos'è la \"bandeja\"?",
-      options: ["Un servizio a effetto", "Un rovescio basso", "Uno smash controllato per mantenere la posizione a rete", "Un pallonetto dal fondo campo"]
+    { q: "Cosa sono i \"pici\"?",
+      options: ["Gnocchetti tipici della Sardegna", "Pasta ripiena ligure", "Spaghettoni toscani tirati a mano", "Tagliatelle all'uovo emiliane"]
     },
-    { q: "Cosa si intende con un \"por tres\"?",
-      options: ["Un doppio fallo di servizio", "Tre punti persi di fila", "Un colpo giocato dopo tre rimbalzi", "Uno smash che fa uscire la palla dal campo scavalcando le pareti"]
+    { q: "In cucina, cosa si intende con \"brunoise\"?",
+      options: ["Una salsa francese al burro", "Un dolce al cioccolato", "Una cottura a bassa temperatura", "Un taglio a cubetti piccolissimi"]
     },
-    { q: "Come si chiama il principale circuito professionistico mondiale, che ha preso il posto del World Padel Tour?",
-      options: ["Premier Padel", "ATP Padel Tour", "Padel Grand Slam", "Pro Padel League"]
+    { q: "Oltre al Parmigiano, quale formaggio si usa nel pesto alla genovese?",
+      options: ["Pecorino", "Gorgonzola", "Ricotta", "Mozzarella"]
     },
-    { q: "Qual è la sigla della Federazione Internazionale di Padel?",
-      options: ["FIPA", "FIP", "IPF", "WPF"]
+    { q: "Quali sono gli ingredienti del soffritto classico?",
+      options: ["Aglio, olio e peperoncino", "Cipolla, carota e sedano", "Cipolla, aglio e prezzemolo", "Pomodoro, basilico e cipolla"]
     },
-    { q: "Come si chiama il colpo in cui si colpisce la palla al volo, prima che tocchi terra?",
-      options: ["Pallonetto", "Rovescio", "Volée", "Dritto"]
+    { q: "Cosa significa \"mantecare\" un risotto?",
+      options: ["Cuocerlo a fuoco vivo", "Lasciarlo riposare coperto", "Renderlo cremoso con burro e formaggio a fine cottura", "Aggiungere il vino all'inizio"]
     },
-    { q: "Di che materiale sono di solito le pareti di fondo dei campi moderni?",
-      options: ["Cemento", "Legno", "Rete metallica", "Vetro"]
+    { q: "Cos'è la \"reazione di Maillard\"?",
+      options: ["Una salsa di base francese", "Un tipo di impasto lievitato", "La cottura sottovuoto", "La reazione che fa dorare e rosolare i cibi"]
     },
-    { q: "Rispetto alla pallina da tennis, quella da padel...",
-      options: ["Ha una pressione leggermente inferiore", "È più grande", "È più pesante", "Deve essere di un altro colore"]
+    { q: "Da quale regione arriva la cacio e pepe?",
+      options: ["Lazio", "Campania", "Toscana", "Abruzzo"]
     }
 ];
 
