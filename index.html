@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/mangia.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/film.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Cucina e MasterChef</h1>
+<h1>🧩 Puzzle Quiz: Sanremo</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "Chi ha vinto la prima edizione di MasterChef Italia, nel 2011?",
-      options: ["Tiziana Stefanelli", "Spyros Theodoridis", "Stefano Callegaro", "Valerio Braschi"]
+    { q: "Quale edizione del Festival sarà Sanremo 2027?",
+      options: ["76ª", "77ª", "75ª", "80ª"]
     },
-    { q: "Quale di questi chef NON fa parte della giuria attuale di MasterChef Italia?",
-      options: ["Bruno Barbieri", "Antonino Cannavacciuolo", "Carlo Cracco", "Giorgio Locatelli"]
+    { q: "Chi sarà conduttore e direttore artistico di Sanremo 2027?",
+      options: ["Carlo Conti", "Amadeus", "Stefano De Martino", "Alessandro Cattelan"]
     },
-    { q: "Con quale farina si preparano i pizzoccheri della Valtellina?",
-      options: ["Farina di castagne", "Farina di mais", "Semola di grano duro", "Farina di grano saraceno"]
+    { q: "In quali date si svolgerà Sanremo 2027?",
+      options: ["9-13 febbraio", "2-6 marzo", "24-28 febbraio", "16-20 febbraio"]
     },
-    { q: "Quale degli attuali giudici è presente fin dalla prima edizione?",
-      options: ["Bruno Barbieri", "Antonino Cannavacciuolo", "Giorgio Locatelli", "Nessuno dei tre"]
+    { q: "Quanti Big saranno in gara a Sanremo 2027?",
+      options: ["24", "30", "26", "22"]
     },
-    { q: "Secondo la tradizione, contesa con Modena, in quale città sono nati i tortellini?",
-      options: ["Parma", "Bologna", "Ferrara", "Reggio Emilia"]
+    { q: "In quale programma vengono annunciati stasera, 11 dicembre, i Big di Sanremo 2027?",
+      options: ["Sanremo Giovani", "Sarà Sanremo", "Aspettando Sanremo", "PrimaFestival"]
     },
-    { q: "Quale ex giudice era famoso per la frase \"Vuoi che muoro?\"",
-      options: ["Carlo Cracco", "Bruno Barbieri", "Joe Bastianich", "Antonia Klugmann"]
+    { q: "Chi annunciò il nuovo conduttore di Sanremo 2027, durante la finale del 2026?",
+      options: ["Amadeus", "Laura Pausini", "Carlo Conti", "Pippo Baudo"]
     },
-    { q: "Come si chiama la prova in cui i concorrenti scoprono gli ingredienti in una scatola?",
-      options: ["Invention Test", "Pressure Test", "Skill Test", "Mystery Box"]
+    { q: "Chi ha vinto il Festival di Sanremo 2026?",
+      options: ["Sayf", "Ditonellapiaga", "Arisa", "Sal Da Vinci"]
     },
-    { q: "Cos'è la \"bagna càuda\" piemontese?",
-      options: ["Una salsa calda di aglio, acciughe e olio", "Un brodo di carne con i bolliti", "Un dolce al cioccolato e nocciole", "Una fonduta di formaggio"]
+    { q: "Con quale canzone è stato vinto Sanremo 2026?",
+      options: ["Per sempre sì", "Tu mi piaci tanto", "Che fastidio!", "Male necessario"]
     },
-    { q: "Quale ingrediente non va nella carbonara tradizionale?",
-      options: ["Guanciale", "Panna", "Pecorino romano", "Pepe nero"]
+    { q: "Quale cantante ha condotto Sanremo 2026 insieme a Carlo Conti?",
+      options: ["Elisa", "Laura Pausini", "Giorgia", "Annalisa"]
     },
-    { q: "Cosa sono i \"pici\"?",
-      options: ["Gnocchetti tipici della Sardegna", "Pasta ripiena ligure", "Spaghettoni toscani tirati a mano", "Tagliatelle all'uovo emiliane"]
+    { q: "In quale anno si tenne la prima edizione del Festival di Sanremo?",
+      options: ["1946", "1955", "1951", "1960"]
     },
-    { q: "In cucina, cosa si intende con \"brunoise\"?",
-      options: ["Una salsa francese al burro", "Un dolce al cioccolato", "Una cottura a bassa temperatura", "Un taglio a cubetti piccolissimi"]
+    { q: "Chi vinse la prima edizione del Festival, con \"Grazie dei fiori\"?",
+      options: ["Mina", "Rita Pavone", "Orietta Berti", "Nilla Pizzi"]
     },
-    { q: "Oltre al Parmigiano, quale formaggio si usa nel pesto alla genovese?",
-      options: ["Pecorino", "Gorgonzola", "Ricotta", "Mozzarella"]
+    { q: "Dove si svolgeva il Festival prima di trasferirsi al Teatro Ariston?",
+      options: ["Al Casinò di Sanremo", "Al Teatro Carlo Felice", "Al Palafiori", "A Villa Ormond"]
     },
-    { q: "Quali sono gli ingredienti del soffritto classico?",
-      options: ["Aglio, olio e peperoncino", "Cipolla, carota e sedano", "Cipolla, aglio e prezzemolo", "Pomodoro, basilico e cipolla"]
+    { q: "Nel 1958 \"Nel blu dipinto di blu\" fu cantata da Domenico Modugno e da quale altro interprete?",
+      options: ["Claudio Villa", "Johnny Dorelli", "Nilla Pizzi", "Tony Renis"]
     },
-    { q: "Cosa significa \"mantecare\" un risotto?",
-      options: ["Cuocerlo a fuoco vivo", "Lasciarlo riposare coperto", "Renderlo cremoso con burro e formaggio a fine cottura", "Aggiungere il vino all'inizio"]
+    { q: "A quale artista è intitolato il Premio della Critica del Festival?",
+      options: ["Lucio Dalla", "Luigi Tenco", "Mia Martini", "Fabrizio De André"]
     },
-    { q: "A cosa è collegato il nome \"Maillard\"?",
-      options: ["Una salsa di base francese", "Un tipo di impasto lievitato", "La cottura sottovuoto", "La reazione che fa dorare e rosolare i cibi"]
+    { q: "Con quale canzone i Måneskin vinsero Sanremo nel 2021?",
+      options: ["Beggin'", "I Wanna Be Your Slave", "Coraline", "Zitti e buoni"]
     },
-    { q: "Da quale regione arriva la cacio e pepe?",
-      options: ["Lazio", "Campania", "Toscana", "Abruzzo"]
+    { q: "Quale conduttore ha presentato più edizioni del Festival?",
+      options: ["Pippo Baudo", "Mike Bongiorno", "Carlo Conti", "Amadeus"]
     }
 ];
 
