@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/a.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/d.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Lucia</h1>
+<h1>🧩 Puzzle Quiz: Domenica In</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "In quale città nacque e fu martirizzata Santa Lucia?",
-      options: ["Catania", "Siracusa", "Palermo", "Messina"]
+    { q: "In quale anno andò in onda la prima puntata di \"Domenica In\"?",
+      options: ["1972", "1976", "1980", "1984"]
     },
-    { q: "Di che cosa è protettrice Santa Lucia?",
-      options: ["Dei marinai", "Degli animali", "Della vista", "Dei viaggiatori"]
+    { q: "Chi ideò e condusse la prima edizione di \"Domenica In\"?",
+      options: ["Pippo Baudo", "Mike Bongiorno", "Corrado", "Raffaella Carrà"]
     },
-    { q: "Perché si dice \"Santa Lucia, il giorno più corto che ci sia\"?",
-      options: ["Perché il 13 dicembre è il solstizio", "Perché lo stabilì un papa", "Per un errore dei calendari moderni", "Perché col calendario giuliano cadeva vicino al solstizio d'inverno"]
+    { q: "Su quale rete va in onda \"Domenica In\"?",
+      options: ["Rai 2", "Canale 5", "Rete 4", "Rai 1"]
     },
-    { q: "In quale città sono custodite oggi le spoglie di Santa Lucia?",
-      options: ["Venezia", "Siracusa", "Roma", "Bari"]
+    { q: "Con quale soprannome affettuoso è conosciuta Mara Venier?",
+      options: ["Zia Mara", "Nonna Mara", "Signora Mara", "Mamma Mara"]
     },
-    { q: "Secondo la tradizione, con quale animale viaggia Santa Lucia per portare i doni?",
-      options: ["Un cavallo", "Un asinello", "Una renna", "Una cicogna"]
+    { q: "A che ora inizia \"Domenica In\"?",
+      options: ["12:00", "14:00", "16:00", "18:00"]
     },
-    { q: "In Svezia, cosa portano in testa le ragazze nella festa di Santa Lucia?",
-      options: ["Un cappello rosso", "Una ghirlanda di fiori", "Una corona di candele", "Un velo rosso"]
+    { q: "In quale mese è iniziata la stagione 2026/27 di \"Domenica In\"?",
+      options: ["Luglio", "Agosto", "Settembre", "Novembre"]
     },
-    { q: "Di cosa parla la celebre canzone napoletana \"Santa Lucia\"?",
-      options: ["Della santa di Siracusa", "Di una ragazza amata", "Di una chiesa di Palermo", "Del borgo marinaro di Napoli"]
+    { q: "Da quali studi va in onda \"Domenica In\"?",
+      options: ["Studio 5 di Cologno Monzese", "Teatro delle Vittorie", "Auditorium Rai di Napoli", "Studi Fabrizio Frizzi di Roma"]
     },
-    { q: "Quale piatto a base di grano si mangia in Sicilia il giorno di Santa Lucia?",
-      options: ["Cuccìa", "Cannolo", "Cassata", "Granita"]
+    { q: "Con quale cantante Carlo Conti condusse \"Domenica In\" nella stagione 2000-2001?",
+      options: ["Iva Zanicchi", "Orietta Berti", "Loretta Goggi", "Rita Pavone"]
     },
-    { q: "Come si chiama il promesso sposo di Lucia Mondella?",
-      options: ["Renzo Mondella", "Renzo Tramaglino", "Lorenzo Bortolo", "Renzo Ferrero"]
+    { q: "Nei primi anni 2000 Paolo Bonolis condusse \"Domenica In\" e quale altro celebre programma Rai?",
+      options: ["Striscia la notizia", "Affari tuoi", "Ciao Darwin", "Avanti un altro"]
     },
-    { q: "Come si chiama la madre di Lucia nei \"Promessi sposi\"?",
-      options: ["Perpetua", "Gertrude", "Agnese", "Maria"]
+    { q: "Quale futuro conduttore di Sanremo guidò \"Domenica In\" nella stagione 1999-2000?",
+      options: ["Fabio Fazio", "Paolo Bonolis", "Amadeus", "Gerry Scotti"]
     },
-    { q: "Nel castello di quale personaggio viene portata Lucia dopo il rapimento?",
-      options: ["Don Rodrigo", "Don Abbondio", "Fra Cristoforo", "L'Innominato"]
+    { q: "Quale celebre gioco telefonico introdusse Gianni Boncompagni a \"Domenica In\"?",
+      options: ["Il Musichiere", "Rischiatutto", "Indovina chi", "Il Cruciverbone"]
     },
-    { q: "Su quale lago si svolge la celebre scena dell'\"Addio, monti\"?",
-      options: ["Lago di Como", "Lago Maggiore", "Lago di Garda", "Lago d'Iseo"]
+    { q: "Chi prese il posto di Corrado alla conduzione nel 1979?",
+      options: ["Pippo Baudo", "Mike Bongiorno", "Raffaella Carrà", "Enzo Tortora"]
     },
-    { q: "In quale città Lucia trova rifugio presso la monaca Gertrude?",
-      options: ["Milano", "Monza", "Bergamo", "Lecco"]
+    { q: "Come si chiamava il programma rivale lanciato da Canale 5 nel 1985?",
+      options: ["Domenica Live", "Buona Domenica", "Domenica Cinque", "Verissimo"]
     },
-    { q: "Chi compose l'opera \"Lucia di Lammermoor\"?",
-      options: ["Giuseppe Verdi", "Giacomo Puccini", "Gaetano Donizetti", "Vincenzo Bellini"]
+    { q: "Con quale showgirl Massimo Giletti condusse \"Domenica In\" tra il 2010 e il 2012?",
+      options: ["Heather Parisi", "Alba Parietti", "Lorella Cuccarini", "Simona Ventura"]
     },
-    { q: "Il celebre fossile di australopiteco \"Lucy\" prende il nome da una canzone di quale gruppo?",
-      options: ["Rolling Stones", "Pink Floyd", "Queen", "Beatles"]
+    { q: "Quanti anni ha compiuto \"Domenica In\" nel 2026?",
+      options: ["40", "45", "25", "50"]
     },
-    { q: "Quale concorso vinse l'attrice Lucia Bosè nel 1947?",
-      options: ["Miss Italia", "Il Festival di Sanremo", "Miss Universo", "Il Cantagiro"]
+    { q: "In quale città è nata Mara Venier?",
+      options: ["Venezia", "Roma", "Treviso", "Padova"]
     }
 ];
 
