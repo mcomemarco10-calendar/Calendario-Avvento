@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/d.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/sm.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Domenica In</h1>
+<h1>🧩 Puzzle Quiz: Piero e Alberto Angela</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "In quale anno andò in onda la prima puntata di \"Domenica In\"?",
-      options: ["1972", "1976", "1980", "1984"]
+    { q: "In quale città nacque Piero Angela?",
+      options: ["Milano", "Torino", "Roma", "Genova"]
     },
-    { q: "Chi ideò e condusse la prima edizione di \"Domenica In\"?",
-      options: ["Pippo Baudo", "Mike Bongiorno", "Corrado", "Raffaella Carrà"]
+    { q: "In quale anno andò in onda la prima puntata di \"Quark\"?",
+      options: ["1975", "1978", "1981", "1985"]
     },
-    { q: "Su quale rete va in onda \"Domenica In\"?",
-      options: ["Rai 2", "Canale 5", "Rete 4", "Rai 1"]
+    { q: "Da dove prende il nome il programma \"Quark\"?",
+      options: ["Da un acronimo inglese", "Da un animale preistorico", "Dal nome di un satellite", "Dalle particelle elementari della materia"]
     },
-    { q: "Con quale soprannome affettuoso è conosciuta Mara Venier?",
-      options: ["Zia Mara", "Nonna Mara", "Signora Mara", "Mamma Mara"]
+    { q: "Di quale compositore è l'\"Aria sulla quarta corda\", la sigla di \"Quark\"?",
+      options: ["Johann Sebastian Bach", "Wolfgang Amadeus Mozart", "Antonio Vivaldi", "Ludwig van Beethoven"]
     },
-    { q: "A che ora inizia \"Domenica In\"?",
-      options: ["12:00", "14:00", "16:00", "18:00"]
+    { q: "Su quale rete andava in onda \"Quark\"?",
+      options: ["Rai 2", "Rai 1", "Rai 3", "Canale 5"]
     },
-    { q: "In quale mese è iniziata la stagione 2026/27 di \"Domenica In\"?",
-      options: ["Luglio", "Agosto", "Settembre", "Novembre"]
+    { q: "Con quale nome d'arte Piero Angela suonava il pianoforte jazz da giovane?",
+      options: ["Pierre Ange", "Pete Angel", "Peter Angela", "Piero Jazz"]
     },
-    { q: "Da quali studi va in onda \"Domenica In\"?",
-      options: ["Studio 5 di Cologno Monzese", "Teatro delle Vittorie", "Auditorium Rai di Napoli", "Studi Fabrizio Frizzi di Roma"]
+    { q: "In quale anno è scomparso Piero Angela?",
+      options: ["2019", "2020", "2021", "2022"]
     },
-    { q: "Con quale cantante Carlo Conti condusse \"Domenica In\" nella stagione 2000-2001?",
-      options: ["Iva Zanicchi", "Orietta Berti", "Loretta Goggi", "Rita Pavone"]
+    { q: "In quale anno \"Quark\" diventò \"Superquark\"?",
+      options: ["1995", "1990", "2000", "1985"]
     },
-    { q: "Nei primi anni 2000 Paolo Bonolis condusse \"Domenica In\" e quale altro celebre programma Rai?",
-      options: ["Striscia la notizia", "Affari tuoi", "Ciao Darwin", "Avanti un altro"]
+    { q: "In quale città è nato Alberto Angela?",
+      options: ["Torino", "Parigi", "Bruxelles", "Roma"]
     },
-    { q: "Quale futuro conduttore di Sanremo guidò \"Domenica In\" nella stagione 1999-2000?",
-      options: ["Fabio Fazio", "Paolo Bonolis", "Amadeus", "Gerry Scotti"]
+    { q: "Quale programma di Alberto Angela ha come sottotitolo \"Il piacere della scoperta\"?",
+      options: ["Meraviglie", "Passaggio a Nord Ovest", "Ulisse", "Noos"]
     },
-    { q: "Quale celebre gioco telefonico introdusse Gianni Boncompagni a \"Domenica In\"?",
-      options: ["Il Musichiere", "Rischiatutto", "Indovina chi", "Il Cruciverbone"]
+    { q: "Qual è il sottotitolo del programma \"Meraviglie\"?",
+      options: ["Viaggio in Italia", "L'Italia nascosta", "I tesori d'Europa", "La penisola dei tesori"]
     },
-    { q: "Chi prese il posto di Corrado alla conduzione nel 1979?",
-      options: ["Pippo Baudo", "Mike Bongiorno", "Raffaella Carrà", "Enzo Tortora"]
+    { q: "Qual è la formazione scientifica di Alberto Angela?",
+      options: ["Paleontologo", "Medico", "Ingegnere", "Astronomo"]
     },
-    { q: "Come si chiamava il programma rivale lanciato da Canale 5 nel 1985?",
-      options: ["Domenica Live", "Buona Domenica", "Domenica Cinque", "Verissimo"]
+    { q: "Qual è il sottotitolo di \"Noos\", il programma scientifico estivo di Alberto Angela?",
+      options: ["Il mondo che cambia", "L'avventura della conoscenza", "Scienza per tutti", "Il futuro è oggi"]
     },
-    { q: "Con quale showgirl Massimo Giletti condusse \"Domenica In\" tra il 2010 e il 2012?",
-      options: ["Heather Parisi", "Alba Parietti", "Lorella Cuccarini", "Simona Ventura"]
+    { q: "In quale luogo si è svolta la serata evento \"Lo spettacolo della conoscenza\" del 2026?",
+      options: ["Arena di Verona", "Reggia di Caserta", "Colosseo", "Pantheon"]
     },
-    { q: "Quanti anni ha compiuto \"Domenica In\" nel 2026?",
-      options: ["40", "45", "25", "50"]
+    { q: "Quale reggia ha raccontato Alberto Angela in un unico piano sequenza, nel 2026?",
+      options: ["Reggia di Caserta", "Schönbrunn", "Buckingham Palace", "Versailles"]
     },
-    { q: "In quale città è nata Mara Venier?",
-      options: ["Venezia", "Roma", "Treviso", "Padova"]
+    { q: "Da quale città è partita la stagione 2026 di \"Ulisse\"?",
+      options: ["New York", "Londra", "Tokyo", "Parigi"]
     }
 ];
 
