@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/sm.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/film.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Piero e Alberto Angela</h1>
+<h1>🧩 Puzzle Quiz: Cucina cinese</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "In quale città nacque Piero Angela?",
-      options: ["Milano", "Torino", "Roma", "Genova"]
+    { q: "Con cosa si mangia tradizionalmente in Cina?",
+      options: ["Forchette di legno", "Bacchette", "Cucchiai d'argento", "Solo con le mani"]
     },
-    { q: "In quale anno andò in onda la prima puntata di \"Quark\"?",
-      options: ["1975", "1978", "1981", "1985"]
+    { q: "Come si chiama la tipica padella cinese, profonda e arrotondata?",
+      options: ["Tajine", "Paellera", "Wok", "Caquelon"]
     },
-    { q: "Da dove prende il nome il programma \"Quark\"?",
-      options: ["Da un acronimo inglese", "Da un animale preistorico", "Dal nome di un satellite", "Dalle particelle elementari della materia"]
+    { q: "Quale animale si usa per il celebre piatto laccato e croccante di Pechino?",
+      options: ["Pollo", "Maiale", "Oca", "Anatra"]
     },
-    { q: "Di quale compositore è l'\"Aria sulla quarta corda\", la sigla di \"Quark\"?",
-      options: ["Johann Sebastian Bach", "Wolfgang Amadeus Mozart", "Antonio Vivaldi", "Ludwig van Beethoven"]
+    { q: "Come vengono cotti di solito gli involtini primavera?",
+      options: ["Fritti", "Bolliti", "Crudi", "Nel forno a legna"]
     },
-    { q: "Su quale rete andava in onda \"Quark\"?",
-      options: ["Rai 2", "Rai 1", "Rai 3", "Canale 5"]
+    { q: "Cosa sono i \"dim sum\"?",
+      options: ["Una zuppa piccante", "Piccoli bocconi, spesso cotti al vapore", "Un tè fermentato", "Un dolce al sesamo"]
     },
-    { q: "Con quale nome d'arte Piero Angela suonava il pianoforte jazz da giovane?",
-      options: ["Pierre Ange", "Pete Angel", "Peter Angela", "Piero Jazz"]
+    { q: "Qual è la bevanda tradizionale che accompagna i pasti in Cina?",
+      options: ["Caffè", "Sakè", "Tè", "Birra di riso"]
     },
-    { q: "In quale anno è scomparso Piero Angela?",
-      options: ["2019", "2020", "2021", "2022"]
+    { q: "Quale salsa scura e salata è usatissima nella cucina cinese?",
+      options: ["Salsa Worcester", "Ketchup", "Pesto", "Salsa di soia"]
     },
-    { q: "In quale anno \"Quark\" diventò \"Superquark\"?",
-      options: ["1995", "1990", "2000", "1985"]
+    { q: "Quale regione cinese è famosa per la cucina molto piccante e per il suo pepe?",
+      options: ["Sichuan", "Canton", "Shanghai", "Pechino"]
     },
-    { q: "In quale città è nato Alberto Angela?",
-      options: ["Torino", "Parigi", "Bruxelles", "Roma"]
+    { q: "Quali sono gli ingredienti tipici del riso alla cantonese?",
+      options: ["Pomodoro e basilico", "Piselli, uovo e prosciutto", "Zafferano e burro", "Latte e cannella"]
     },
-    { q: "Quale programma di Alberto Angela ha come sottotitolo \"Il piacere della scoperta\"?",
-      options: ["Meraviglie", "Passaggio a Nord Ovest", "Ulisse", "Noos"]
+    { q: "Dove sono stati inventati i biscotti della fortuna?",
+      options: ["In Cina", "In Corea", "Negli Stati Uniti", "In Vietnam"]
     },
-    { q: "Qual è il sottotitolo del programma \"Meraviglie\"?",
-      options: ["Viaggio in Italia", "L'Italia nascosta", "I tesori d'Europa", "La penisola dei tesori"]
+    { q: "Quale piatto si prepara tradizionalmente per il Capodanno cinese?",
+      options: ["La pizza", "Il sushi", "La paella", "I ravioli (jiaozi)"]
     },
-    { q: "Qual è la formazione scientifica di Alberto Angela?",
-      options: ["Paleontologo", "Medico", "Ingegnere", "Astronomo"]
+    { q: "Che sapore ha il maiale in agrodolce?",
+      options: ["Dolce e aspro", "Solo piccante", "Amaro", "Affumicato"]
     },
-    { q: "Qual è il sottotitolo di \"Noos\", il programma scientifico estivo di Alberto Angela?",
-      options: ["Il mondo che cambia", "L'avventura della conoscenza", "Scienza per tutti", "Il futuro è oggi"]
+    { q: "Da quale legume si ricava il tofu?",
+      options: ["Ceci", "Soia", "Lenticchie", "Fagioli rossi"]
     },
-    { q: "In quale luogo si è svolta la serata evento \"Lo spettacolo della conoscenza\" del 2026?",
-      options: ["Arena di Verona", "Reggia di Caserta", "Colosseo", "Pantheon"]
+    { q: "Con cosa si fanno i trasparenti \"spaghetti di soia\"?",
+      options: ["Riso", "Grano", "Fagioli mungo", "Mais"]
     },
-    { q: "Quale reggia ha raccontato Alberto Angela in un unico piano sequenza, nel 2026?",
-      options: ["Reggia di Caserta", "Schönbrunn", "Buckingham Palace", "Versailles"]
+    { q: "Quale frutta secca accompagna il pollo in un piatto classico dei ristoranti cinesi?",
+      options: ["Noci", "Pistacchi", "Nocciole", "Mandorle"]
     },
-    { q: "Da quale città è partita la stagione 2026 di \"Ulisse\"?",
-      options: ["New York", "Londra", "Tokyo", "Parigi"]
+    { q: "Qual è il tipo di tè più bevuto in Cina?",
+      options: ["Tè verde", "Tè nero", "Tè alla menta", "Tè con latte"]
     }
 ];
 
