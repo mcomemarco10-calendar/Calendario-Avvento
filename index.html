@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/dd.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/e.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Cucina cinese</h1>
+<h1>🧩 Puzzle Quiz: Marvel e Avengers</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "Con cosa si mangia tradizionalmente in Cina?",
-      options: ["Forchette di legno", "Bacchette", "Cucchiai d'argento", "Solo con le mani"]
+    { q: "In quale anno è uscito \"Iron Man\", il primo film del Marvel Cinematic Universe?",
+      options: ["2006", "2008", "2010", "2012"]
     },
-    { q: "Come si chiama la tipica padella cinese, profonda e arrotondata?",
-      options: ["Tajine", "Paellera", "Wok", "Caquelon"]
+    { q: "Chi ha diretto \"The Avengers\" del 2012?",
+      options: ["Jon Favreau", "James Gunn", "Joss Whedon", "Taika Waititi"]
     },
-    { q: "Quale animale si usa per il celebre piatto laccato e croccante di Pechino?",
-      options: ["Pollo", "Maiale", "Oca", "Anatra"]
+    { q: "Quante sono le Gemme dell'Infinito cercate da Thanos?",
+      options: ["4", "5", "7", "6"]
     },
-    { q: "Come vengono cotti di solito gli involtini primavera?",
-      options: ["Fritti", "Bolliti", "Crudi", "Nel forno a legna"]
+    { q: "Con quale gesto Thanos cancella metà degli esseri viventi dell'universo?",
+      options: ["Uno schiocco di dita", "Un pugno a terra", "Un urlo", "Un battito di mani"]
     },
-    { q: "Cosa sono i \"dim sum\"?",
-      options: ["Una zuppa piccante", "Piccoli bocconi, spesso cotti al vapore", "Un tè fermentato", "Un dolce al sesamo"]
+    { q: "Quale frase pronuncia Tony Stark prima del suo schiocco finale in \"Endgame\"?",
+      options: ["Avengers, uniamoci", "Io sono Iron Man", "Ti amo tremila", "Io sono inevitabile"]
     },
-    { q: "Qual è la bevanda tradizionale che accompagna i pasti in Cina?",
-      options: ["Caffè", "Sakè", "Tè", "Birra di riso"]
+    { q: "Chi dice a Tony Stark \"Ti amo tremila\"?",
+      options: ["Pepper Potts", "Peter Parker", "Sua figlia Morgan", "Happy Hogan"]
     },
-    { q: "Quale salsa scura e salata è usatissima nella cucina cinese?",
-      options: ["Salsa Worcester", "Ketchup", "Pesto", "Salsa di soia"]
+    { q: "Di quale metallo è fatto lo scudo di Capitan America?",
+      options: ["Adamantio", "Titanio", "Uru", "Vibranio"]
     },
-    { q: "Quale regione cinese è famosa per la cucina molto piccante e per il suo pepe?",
-      options: ["Sichuan", "Canton", "Shanghai", "Pechino"]
+    { q: "Di quale supereroe è la patria il Wakanda?",
+      options: ["Black Panther", "Thor", "Doctor Strange", "Ant-Man"]
     },
-    { q: "Quali sono gli ingredienti tipici del riso alla cantonese?",
-      options: ["Pomodoro e basilico", "Piselli, uovo e prosciutto", "Zafferano e burro", "Latte e cannella"]
+    { q: "Come si chiama il primo martello di Thor?",
+      options: ["Stormbreaker", "Mjolnir", "Gungnir", "Jarnbjorn"]
     },
-    { q: "Dove sono stati inventati i biscotti della fortuna?",
-      options: ["In Cina", "In Corea", "Negli Stati Uniti", "In Vietnam"]
+    { q: "Chi interpreta Natasha Romanoff, la Vedova Nera?",
+      options: ["Elizabeth Olsen", "Brie Larson", "Scarlett Johansson", "Zoe Saldaña"]
     },
-    { q: "Quale piatto si prepara tradizionalmente per il Capodanno cinese?",
-      options: ["La pizza", "Il sushi", "La paella", "I ravioli (jiaozi)"]
+    { q: "Chi interpreta Hulk a partire da \"The Avengers\" del 2012?",
+      options: ["Edward Norton", "Eric Bana", "Lou Ferrigno", "Mark Ruffalo"]
     },
-    { q: "Che sapore ha il maiale in agrodolce?",
-      options: ["Dolce e aspro", "Solo piccante", "Amaro", "Affumicato"]
+    { q: "In quale anno è uscito \"Avengers: Endgame\"?",
+      options: ["2019", "2018", "2020", "2017"]
     },
-    { q: "Da quale legume si ricava il tofu?",
-      options: ["Ceci", "Soia", "Lenticchie", "Fagioli rossi"]
+    { q: "Chi interpreta il Dottor Destino in \"Avengers: Doomsday\"?",
+      options: ["Pedro Pascal", "Robert Downey Jr.", "Benedict Cumberbatch", "Chris Evans"]
     },
-    { q: "Con cosa si fanno i trasparenti \"spaghetti di soia\"?",
-      options: ["Riso", "Grano", "Fagioli mungo", "Mais"]
+    { q: "Chi ha diretto \"Avengers: Doomsday\"?",
+      options: ["Joss Whedon", "James Gunn", "Anthony e Joe Russo", "Sam Raimi"]
     },
-    { q: "Quale frutta secca accompagna il pollo in un piatto classico dei ristoranti cinesi?",
-      options: ["Noci", "Pistacchi", "Nocciole", "Mandorle"]
+    { q: "Oltre agli X-Men, quale famiglia di supereroi si unisce agli Avengers in \"Doomsday\"?",
+      options: ["Guardiani della Galassia", "Inumani", "Eterni", "Fantastici Quattro"]
     },
-    { q: "Qual è il tipo di tè più bevuto in Cina?",
-      options: ["Tè verde", "Tè nero", "Tè alla menta", "Tè con latte"]
+    { q: "Come si intitola il film degli Avengers che seguirà \"Doomsday\" nel 2027?",
+      options: ["Avengers: Secret Wars", "Avengers: The Kang Dynasty", "Avengers: Infinity Saga", "Avengers: Civil War II"]
     }
 ];
 
