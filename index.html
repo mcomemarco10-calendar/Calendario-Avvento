@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/e.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/i.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Marvel e Avengers</h1>
+<h1>🧩 Puzzle Quiz: Dune</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "In quale anno è uscito \"Iron Man\", il primo film del Marvel Cinematic Universe?",
-      options: ["2006", "2008", "2010", "2012"]
+    { q: "Chi ha diretto la trilogia di \"Dune\"?",
+      options: ["Christopher Nolan", "Denis Villeneuve", "Ridley Scott", "David Lynch"]
     },
-    { q: "Chi ha diretto \"The Avengers\" del 2012?",
-      options: ["Jon Favreau", "James Gunn", "Joss Whedon", "Anthony e Joe Russo"]
+    { q: "Chi ha scritto i romanzi da cui sono tratti i film di \"Dune\"?",
+      options: ["Isaac Asimov", "Philip K. Dick", "Frank Herbert", "Arthur C. Clarke"]
     },
-    { q: "Quante sono le Gemme dell'Infinito cercate da Thanos?",
-      options: ["4", "5", "7", "6"]
+    { q: "Come si chiama il pianeta deserto al centro della saga?",
+      options: ["Caladan", "Giedi Prime", "Kaitain", "Arrakis"]
     },
-    { q: "Con quale gesto Thanos cancella metà degli esseri viventi dell'universo?",
-      options: ["Uno schiocco di dita", "Un pugno a terra", "Un urlo", "Un battito di mani"]
+    { q: "Qual è la preziosa sostanza che si trova solo su Arrakis?",
+      options: ["La spezia", "Il vibranio", "Il dilitio", "L'unobtainium"]
     },
-    { q: "Quale frase pronuncia Tony Stark prima del suo schiocco finale in \"Endgame\"?",
-      options: ["Avengers, uniamoci", "Io sono Iron Man", "Ti amo tremila", "Io sono inevitabile"]
+    { q: "Chi interpreta Paul Atreides?",
+      options: ["Tom Holland", "Timothée Chalamet", "Austin Butler", "Robert Pattinson"]
     },
-    { q: "Chi dice a Tony Stark \"Ti amo tremila\"?",
-      options: ["Pepper Potts", "Peter Parker", "Sua figlia Morgan", "Happy Hogan"]
+    { q: "Da quale pianeta proviene la casata Atreides?",
+      options: ["Arrakis", "Giedi Prime", "Caladan", "Salusa Secundus"]
     },
-    { q: "Di quale metallo è fatto lo scudo di Capitan America?",
-      options: ["Adamantio", "Titanio", "Uru", "Vibranio"]
+    { q: "Come si chiama il popolo che vive nel deserto di Arrakis?",
+      options: ["Harkonnen", "Sardaukar", "Bene Gesserit", "Fremen"]
     },
-    { q: "Di quale supereroe è la patria il Wakanda?",
-      options: ["Black Panther", "Thor", "Doctor Strange", "Ant-Man"]
+    { q: "Quali creature giganti vivono sotto le sabbie di Arrakis?",
+      options: ["I vermi delle sabbie", "I draghi", "Gli scorpioni giganti", "I serpenti marini"]
     },
-    { q: "Come si chiama il primo martello di Thor?",
-      options: ["Stormbreaker", "Mjolnir", "Gungnir", "Jarnbjorn"]
+    { q: "Chi interpreta il crudele Feyd-Rautha Harkonnen in \"Dune - Parte Due\"?",
+      options: ["Dave Bautista", "Austin Butler", "Stellan Skarsgård", "Javier Bardem"]
     },
-    { q: "Chi interpreta Natasha Romanoff, la Vedova Nera?",
-      options: ["Elizabeth Olsen", "Brie Larson", "Scarlett Johansson", "Zoe Saldana"]
+    { q: "Chi ha composto la colonna sonora dei primi due film?",
+      options: ["John Williams", "Ludwig Göransson", "Hans Zimmer", "Alexandre Desplat"]
     },
-    { q: "Chi interpreta Hulk a partire da \"The Avengers\" del 2012?",
-      options: ["Edward Norton", "Eric Bana", "Lou Ferrigno", "Mark Ruffalo"]
+    { q: "Quanti premi Oscar ha vinto il primo \"Dune\" (2021)?",
+      options: ["2", "3", "4", "6"]
     },
-    { q: "In quale anno è uscito \"Avengers: Endgame\"?",
-      options: ["2019", "2018", "2020", "2017"]
+    { q: "Chi interpreta Chani, la ragazza Fremen amata da Paul?",
+      options: ["Zendaya", "Florence Pugh", "Rebecca Ferguson", "Anya Taylor-Joy"]
     },
-    { q: "Chi interpreta il Dottor Destino in \"Avengers: Doomsday\"?",
-      options: ["Pedro Pascal", "Robert Downey Jr.", "Benedict Cumberbatch", "Chris Evans"]
+    { q: "A quale romanzo si ispira \"Dune - Parte Tre\"?",
+      options: ["I figli di Dune", "Messia di Dune", "L'imperatore-dio di Dune", "Gli eretici di Dune"]
     },
-    { q: "Chi ha diretto \"Avengers: Doomsday\"?",
-      options: ["Joss Whedon", "James Gunn", "Anthony e Joe Russo", "Sam Raimi"]
+    { q: "Quale personaggio mutaforma interpreta Robert Pattinson in \"Dune - Parte Tre\"?",
+      options: ["Duncan Idaho", "Stilgar", "Scytale", "Feyd-Rautha"]
     },
-    { q: "Oltre agli X-Men, quale famiglia di supereroi si unisce agli Avengers in \"Doomsday\"?",
-      options: ["Guardiani della Galassia", "Inumani", "Eterni", "Fantastici Quattro"]
+    { q: "Chi interpreta Alia, la sorella di Paul, in \"Dune - Parte Tre\"?",
+      options: ["Zendaya", "Florence Pugh", "Léa Seydoux", "Anya Taylor-Joy"]
     },
-    { q: "Come si intitola il film degli Avengers che seguirà \"Doomsday\" nel 2027?",
-      options: ["Avengers: Secret Wars", "Avengers: The Kang Dynasty", "Avengers: Infinity Saga", "Avengers: Civil War II"]
+    { q: "Quale attore torna nei panni di Duncan Idaho in \"Dune - Parte Tre\"?",
+      options: ["Jason Momoa", "Josh Brolin", "Dave Bautista", "Oscar Isaac"]
     }
 ];
 
