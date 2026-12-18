@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/ij.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/c.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Dune</h1>
+<h1>🧩 Puzzle Quiz: La cotoletta alla milanese</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "Chi ha diretto la trilogia di \"Dune\"?",
-      options: ["Christopher Nolan", "Denis Villeneuve", "Ridley Scott", "David Lynch"]
+    { q: "Quale taglio di carne si usa per la cotoletta alla milanese tradizionale?",
+      options: ["Petto di pollo", "Costoletta di vitello con l'osso", "Fesa di tacchino", "Lonza di maiale"]
     },
-    { q: "Chi ha scritto i romanzi da cui sono tratti i film di \"Dune\"?",
-      options: ["Isaac Asimov", "Philip K. Dick", "Frank Herbert", "Arthur Clarke"]
+    { q: "In cosa si cuoce tradizionalmente la cotoletta alla milanese?",
+      options: ["Olio extravergine d'oliva", "Strutto", "Burro chiarificato", "Olio di semi"]
     },
-    { q: "Come si chiama il pianeta deserto al centro della saga?",
-      options: ["Caladan", "Giedi Prime", "Kaitain", "Arrakis"]
+    { q: "Com'è fatta l'impanatura tradizionale della cotoletta alla milanese?",
+      options: ["Farina, uovo e pangrattato", "Solo farina", "Pastella di birra", "Uovo e pangrattato"]
     },
-    { q: "Qual è la preziosa sostanza che si trova solo su Arrakis?",
-      options: ["La spezia", "Il vibranio", "Il dilitio", "L'unobtainium"]
+    { q: "Cos'è la cotoletta \"a orecchia d'elefante\"?",
+      options: ["Una cotoletta sottilissima e senza osso", "Una cotoletta ripiena", "Una cotoletta di maiale", "Una cotoletta al sugo"]
     },
-    { q: "Chi interpreta Paul Atreides?",
-      options: ["Tom Holland", "Timothée Chalamet", "Austin Butler", "Robert Pattinson"]
+    { q: "Il nome \"cotoletta\" viene dal francese \"côtelette\". Cosa significa?",
+      options: ["Piccola fetta", "Piccola costola", "Carne fritta", "Pane croccante"]
     },
-    { q: "Da quale pianeta proviene la casata Atreides?",
-      options: ["Arrakis", "Giedi Prime", "Caladan", "Salusa Secundus"]
+    { q: "In quale secolo risale il pranzo con i \"lombolos cum panitio\", citato come antenato della cotoletta?",
+      options: ["X secolo", "XV secolo", "XII secolo", "XVIII secolo"]
     },
-    { q: "Come si chiama il popolo che vive nel deserto di Arrakis?",
-      options: ["Harkonnen", "Sardaukar", "Bene Gesserit", "Fremen"]
+    { q: "Quale illuminista milanese, nella sua \"Storia di Milano\", racconta di un banchetto medievale con i \"lombolos cum panitio\", considerati gli antenati della cotoletta?",
+      options: ["Alessandro Manzoni", "Carlo Porta", "Cesare Beccaria", "Pietro Verri"]
     },
-    { q: "Quali creature giganti vivono sotto le sabbie di Arrakis?",
-      options: ["I vermi", "I draghi", "Gli scorpioni", "I serpenti"]
+    { q: "In quale basilica milanese, secondo la tradizione, furono serviti nel Medioevo i \"lombolos cum panitio\", considerati gli antenati della cotoletta?",
+      options: ["Sant'Ambrogio", "Il Duomo", "San Lorenzo", "Santa Maria delle Grazie"]
     },
-    { q: "Chi interpreta il crudele Feyd-Rautha Harkonnen in \"Dune - Parte Due\"?",
-      options: ["Dave Bautista", "Austin Butler", "Stellan Skarsgård", "Javier Bardem"]
+    { q: "Secondo la leggenda, quale feldmaresciallo austriaco avrebbe portato la ricetta da Milano a Vienna?",
+      options: ["Metternich", "Radetzky", "Francesco Giuseppe", "Bismark"]
     },
-    { q: "Chi ha composto la colonna sonora dei primi due film?",
-      options: ["John Williams", "Ludwig Göransson", "Hans Zimmer", "Alexandre Desplat"]
+    { q: "Quale riconoscimento ha dato il Comune di Milano alla costoletta alla milanese?",
+      options: ["DOP", "IGP", "De.Co.", "STG"]
     },
-    { q: "Quanti premi Oscar ha vinto il primo \"Dune\" (2021)?",
-      options: ["2", "3", "4", "6"]
+    { q: "Come si chiama la \"cugina\" austriaca della cotoletta alla milanese?",
+      options: ["Bratwurst", "Strudel", "Sacher", "Wiener Schnitzel"]
     },
-    { q: "Chi interpreta Chani, la ragazza Fremen amata da Paul?",
-      options: ["Zendaya", "Florence Pugh", "Rebecca Ferguson", "Anya Taylor-Joy"]
+    { q: "Rispetto alla milanese, la \"cugina\" austriaca di solito è...",
+      options: ["Senza osso e passata anche nella farina", "Cotta alla griglia", "Ripiena di formaggio", "Servita con sugo di pomodoro"]
     },
-    { q: "A quale romanzo si ispira \"Dune - Parte Tre\"?",
-      options: ["I figli di Dune", "Messia di Dune", "L'imperatore-dio di Dune", "Gli eretici di Dune"]
+    { q: "Come si chiama la cotoletta di maiale impanata tipica del Giappone?",
+      options: ["Tempura", "Tonkatsu", "Yakitori", "Ramen"]
     },
-    { q: "Quale personaggio mutaforma interpreta Robert Pattinson in \"Dune - Parte Tre\"?",
-      options: ["Duncan Idaho", "Stilgar", "Scytale", "Feyd-Rautha"]
+    { q: "Come si chiama la versione sudamericana coperta di pomodoro, prosciutto e formaggio?",
+      options: ["Milanesa a la romana", "Milanesa a la siciliana", "Milanesa a la napolitana", "Milanesa a la genovesa"]
     },
-    { q: "Chi interpreta Alia, la sorella di Paul, in \"Dune - Parte Tre\"?",
-      options: ["Zendaya", "Florence Pugh", "Léa Seydoux", "Anya Taylor-Joy"]
+    { q: "Cosa c'è dentro il cordon bleu?",
+      options: ["Funghi e panna", "Spinaci e ricotta", "Salsiccia", "Prosciutto e formaggio"]
     },
-    { q: "Quale attore torna nei panni di Duncan Idaho in \"Dune - Parte Tre\"?",
-      options: ["Jason Momoa", "Josh Brolin", "Dave Bautista", "Oscar Isaac"]
+    { q: "In quale Paese la \"milanesa\", portata dagli emigrati italiani, è diventata un piatto nazionale?",
+      options: ["Argentina", "Brasile", "Colombia", "Uruguay"]
     }
 ];
 
