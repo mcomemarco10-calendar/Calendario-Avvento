@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/c.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/nhf.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: La cotoletta alla milanese</h1>
+<h1>🧩 Puzzle Quiz: Southampton</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "Quale taglio di carne si usa per la cotoletta alla milanese tradizionale?",
-      options: ["Petto di pollo", "Costoletta di vitello con l'osso", "Fesa di tacchino", "Lonza di maiale"]
+    { q: "In quale contea inglese si trova Southampton?",
+      options: ["Kent", "Hampshire", "Dorset", "Sussex"]
     },
-    { q: "In cosa si cuoce tradizionalmente la cotoletta alla milanese?",
-      options: ["Olio extravergine d'oliva", "Strutto", "Burro chiarificato", "Olio di semi"]
+    { q: "Quale celebre nave partì da Southampton per il suo primo e ultimo viaggio?",
+      options: ["Lusitania", "Britannic", "Titanic", "Queen Mary"]
     },
-    { q: "Com'è fatta l'impanatura tradizionale della cotoletta alla milanese?",
-      options: ["Farina, uovo e pangrattato", "Solo farina", "Pastella di birra", "Uovo e pangrattato"]
+    { q: "Quale nave dei Padri Pellegrini salpò da Southampton diretta in America?",
+      options: ["Santa Maria", "Endeavour", "Victory", "Mayflower"]
     },
-    { q: "Cos'è la cotoletta \"a orecchia d'elefante\"?",
-      options: ["Una cotoletta sottilissima e senza osso", "Una cotoletta ripiena", "Una cotoletta di maiale", "Una cotoletta al sugo"]
+    { q: "Quale isola si raggiunge in traghetto da Southampton?",
+      options: ["Isola di Wight", "Isola di Man", "Jersey", "Anglesey"]
     },
-    { q: "Il nome \"cotoletta\" viene dal francese \"côtelette\". Cosa significa?",
-      options: ["Piccola fetta", "Piccola costola", "Carne fritta", "Pane croccante"]
+    { q: "Su quale mare si affaccia Southampton?",
+      options: ["Mare del Nord", "Canale della Manica", "Mare d'Irlanda", "Mar Baltico"]
     },
-    { q: "In quale secolo risale il pranzo con i \"lombolos cum panitio\", citato come antenato della cotoletta?",
-      options: ["X secolo", "XV secolo", "XII secolo", "XVIII secolo"]
+    { q: "Come si chiama la grande porta medievale nel centro di Southampton?",
+      options: ["Marble Arch", "Tower Gate", "Bargate", "Temple Bar"]
     },
-    { q: "Quale illuminista milanese, nella sua \"Storia di Milano\", racconta di un banchetto medievale con i \"lombolos cum panitio\", considerati gli antenati della cotoletta?",
-      options: ["Alessandro Manzoni", "Carlo Porta", "Cesare Beccaria", "Pietro Verri"]
+    { q: "Dove si terrà ECIR 2027, la Conferenza europea a cui Marco parteciperà dal 21 al 25 marzo?",
+      options: ["Al SeaCity Museum", "Sul Queen Mary 2", "Al Leonardo Royal Hotel", "Allo stadio del Southampton FC"]
     },
-    { q: "In quale basilica milanese, secondo la tradizione, furono serviti nel Medioevo i \"lombolos cum panitio\", considerati gli antenati della cotoletta?",
-      options: ["Sant'Ambrogio", "Il Duomo", "San Lorenzo", "Santa Maria delle Grazie"]
+    { q: "In quale nazione del Regno Unito si trova Southampton?",
+      options: ["Inghilterra", "Scozia", "Galles", "Irlanda del Nord"]
     },
-    { q: "Secondo la leggenda, quale feldmaresciallo austriaco avrebbe portato la ricetta da Milano a Vienna?",
-      options: ["Metternich", "Radetzky", "Francesco Giuseppe", "Bismark"]
+    { q: "In quale anno Southampton ha ottenuto ufficialmente il titolo di città?",
+      options: ["1900", "1964", "1835", "2000"]
     },
-    { q: "Quale riconoscimento ha dato il Comune di Milano alla costoletta alla milanese?",
-      options: ["DOP", "IGP", "De.Co.", "STG"]
+    { q: "Per cosa è famosa soprattutto Southampton?",
+      options: ["Per il suo aeroporto", "Per il suo castello", "Per il suo grande porto", "Per le sue piste da sci"]
     },
-    { q: "Come si chiama la \"cugina\" austriaca della cotoletta alla milanese?",
-      options: ["Bratwurst", "Strudel", "Sacher", "Wiener Schnitzel"]
+    { q: "Qual è il soprannome della squadra di calcio del Southampton?",
+      options: ["The Gunners", "The Hammers", "The Toffees", "The Saints"]
     },
-    { q: "Rispetto alla milanese, la \"cugina\" austriaca di solito è...",
-      options: ["Senza osso e passata anche nella farina", "Cotta alla griglia", "Ripiena di formaggio", "Servita con sugo di pomodoro"]
+    { q: "Come si chiama lo stadio attuale del Southampton?",
+      options: ["St Mary's Stadium", "Anfield", "The Dell", "Goodison Park"]
     },
-    { q: "Come si chiama la cotoletta di maiale impanata tipica del Giappone?",
-      options: ["Tempura", "Tonkatsu", "Yakitori", "Ramen"]
+    { q: "Contro quale squadra il Southampton vinse la finale della FA Cup del 1976?",
+      options: ["Liverpool", "Manchester United", "Arsenal", "Chelsea"]
     },
-    { q: "Come si chiama la versione sudamericana coperta di pomodoro, prosciutto e formaggio?",
-      options: ["Milanesa a la romana", "Milanesa a la siciliana", "Milanesa a la napolitana", "Milanesa a la genovesa"]
+    { q: "Di che colori è la maglia del Southampton?",
+      options: ["Blu e bianco", "Giallo e nero", "Rosso e bianco", "Verde e bianco"]
     },
-    { q: "Cosa c'è dentro il cordon bleu?",
-      options: ["Funghi e panna", "Spinaci e ricotta", "Salsiccia", "Prosciutto e formaggio"]
+    { q: "Qual è la grande rivale storica del Southampton, nel derby della costa sud?",
+      options: ["Brighton", "Bournemouth", "Reading", "Portsmouth"]
     },
-    { q: "In quale Paese la \"milanesa\", portata dagli emigrati italiani, è diventata un piatto nazionale?",
-      options: ["Argentina", "Brasile", "Colombia", "Uruguay"]
+    { q: "In quale campionato ha giocato il Southampton nella stagione 2024-25?",
+      options: ["Premier League", "Championship", "League One", "National League"]
     }
 ];
 
