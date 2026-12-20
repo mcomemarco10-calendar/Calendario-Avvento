@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/nhf.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/kj.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Southampton</h1>
+<h1>🧩 Puzzle Quiz: Gli Hamptons</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "In quale contea inglese si trova Southampton?",
-      options: ["Kent", "Hampshire", "Dorset", "Sussex"]
+    { q: "In quale stato americano si trovano gli Hamptons?",
+      options: ["New Jersey", "New York", "Massachusetts", "Connecticut"]
     },
-    { q: "Quale celebre nave partì da Southampton per il suo primo e ultimo viaggio?",
-      options: ["Lusitania", "Britannic", "Titanic", "Queen Mary"]
+    { q: "Su quale isola si trovano gli Hamptons?",
+      options: ["Staten Island", "Martha's Vineyard", "Long Island", "Nantucket"]
     },
-    { q: "Quale nave dei Padri Pellegrini salpò da Southampton diretta in America?",
-      options: ["Santa Maria", "Endeavour", "Victory", "Mayflower"]
+    { q: "In quale film di Woody Allen c'è la celebre scena delle aragoste in una casa al mare negli Hamptons?",
+      options: ["Manhattan", "Hannah e le sue sorelle", "Zelig", "Io e Annie"]
     },
-    { q: "Quale isola si raggiunge in traghetto da Southampton?",
-      options: ["Isola di Wight", "Isola di Man", "Jersey", "Anglesey"]
+    { q: "Quale località, all'estremità orientale degli Hamptons, è famosa per il suo faro?",
+      options: ["Montauk", "Sag Harbor", "Bridgehampton", "Quogue"]
     },
-    { q: "Su quale mare si affaccia Southampton?",
-      options: ["Mare del Nord", "Canale della Manica", "Mare d'Irlanda", "Mar Baltico"]
+    { q: "Quale presidente americano autorizzò la costruzione del faro della domanda precedente?",
+      options: ["Thomas Jefferson", "George Washington", "Abraham Lincoln", "John Adams"]
     },
-    { q: "Come si chiama la grande porta medievale nel centro di Southampton?",
-      options: ["Marble Arch", "Tower Gate", "Bargate", "Temple Bar"]
+    { q: "Quale località degli Hamptons porta il nome di una città inglese?",
+      options: ["Bristol", "Plymouth", "Southampton", "Dover"]
     },
-    { q: "Dove si terrà ECIR 2027, la Conferenza europea a cui Marco parteciperà dal 21 al 25 marzo?",
-      options: ["Al SeaCity Museum", "Sul Queen Mary 2", "Al Leonardo Royal Hotel", "Allo stadio del Southampton FC"]
+    { q: "Cos'era in passato Sag Harbor?",
+      options: ["Una base militare", "Una miniera d'oro", "Un porto per il tabacco", "Un porto baleniero"]
     },
-    { q: "In quale nazione del Regno Unito si trova Southampton?",
-      options: ["Inghilterra", "Scozia", "Galles", "Irlanda del Nord"]
+    { q: "Quale pittore viveva e dipingeva a East Hampton con la moglie Lee Krasner?",
+      options: ["Jackson Pollock", "Andy Warhol", "Pablo Picasso", "Roy Lichtenstein"]
     },
-    { q: "In quale anno Southampton ha ottenuto ufficialmente il titolo di città?",
-      options: ["1900", "1964", "1835", "2000"]
+    { q: "Quale storico campo da golf degli Hamptons ha ospitato lo US Open nel 2026?",
+      options: ["Augusta National", "Shinnecock Hills", "Pebble Beach", "St Andrews"]
     },
-    { q: "Per cosa è famosa soprattutto Southampton?",
-      options: ["Per il suo aeroporto", "Per il suo castello", "Per il suo grande porto", "Per le sue piste da sci"]
+    { q: "Quale festa americana segna tradizionalmente la fine dell'estate negli Hamptons?",
+      options: ["Thanksgiving", "Independence Day", "Labor Day", "Halloween"]
     },
-    { q: "Qual è il soprannome della squadra di calcio del Southampton?",
-      options: ["The Gunners", "The Hammers", "The Toffees", "The Saints"]
+    { q: "Come si chiama il celebre pullman di linea diretto agli Hamptons?",
+      options: ["Greyhound", "Megabus", "Coastal Express", "Hampton Jitney"]
     },
-    { q: "Come si chiama lo stadio attuale del Southampton?",
-      options: ["St Mary's Stadium", "Anfield", "The Dell", "Goodison Park"]
+    { q: "In quale serie TV un medico in disgrazia diventa il \"dottore dei ricchi\" negli Hamptons?",
+      options: ["Royal Pains", "Dr. House", "Grey's Anatomy", "Scrubs"]
     },
-    { q: "Contro quale squadra il Southampton vinse la finale della FA Cup del 1976?",
-      options: ["Liverpool", "Manchester United", "Arsenal", "Chelsea"]
+    { q: "Quale serie TV racconta una giovane donna che torna negli Hamptons per vendicarsi?",
+      options: ["Gossip Girl", "Revenge", "The O.C.", "Desperate Housewives"]
     },
-    { q: "Di che colori è la maglia del Southampton?",
-      options: ["Blu e bianco", "Giallo e nero", "Rosso e bianco", "Verde e bianco"]
+    { q: "In quale film Jack Nicholson e Diane Keaton si innamorano in una villa negli Hamptons?",
+      options: ["Qualcosa è cambiato", "Voglia di tenerezza", "Tutto può succedere", "Shining"]
     },
-    { q: "Qual è la grande rivale storica del Southampton, nel derby della costa sud?",
-      options: ["Brighton", "Bournemouth", "Reading", "Portsmouth"]
+    { q: "In quale serie TV, ambientata in una località balneare degli Hamptons, si centra su una relazione clandestina?",
+      options: ["Big Little Lies", "Downton Abbey", "Mad Men", "The Affair"]
     },
-    { q: "In quale campionato ha giocato il Southampton nella stagione 2024-25?",
-      options: ["Premier League", "Championship", "League One", "National League"]
+    { q: "Il documentario \"Grey Gardens\" racconta due parenti di quale First Lady, che vivevano in una villa degli Hamptons?",
+      options: ["Jacqueline Kennedy", "Michelle Obama", "Nancy Reagan", "Eleanor Roosevelt"]
     }
 ];
 
