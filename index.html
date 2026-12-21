@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/kj.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/film.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Gli Hamptons</h1>
+<h1>🧩 Puzzle Quiz: Castle</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "In quale stato americano si trovano gli Hamptons?",
-      options: ["New Jersey", "New York", "Massachusetts", "Connecticut"]
+    { q: "Chi interpreta Richard Castle?",
+      options: ["Simon Baker", "Nathan Fillion", "Matthew Perry", "Neil Patrick Harris"]
     },
-    { q: "Su quale isola si trovano gli Hamptons?",
-      options: ["Staten Island", "Martha's Vineyard", "Long Island", "Nantucket"]
+    { q: "Chi interpreta la detective Kate Beckett?",
+      options: ["Emily Deschanel", "Jennifer Love Hewitt", "Stana Katic", "Sarah Shahi"]
     },
-    { q: "In quale film di Woody Allen c'è la celebre scena delle aragoste in una casa al mare negli Hamptons?",
-      options: ["Manhattan", "Hannah e le sue sorelle", "Zelig", "Io e Annie"]
+    { q: "Che lavoro fa Richard Castle?",
+      options: ["Avvocato", "Giornalista", "Medico legale", "Scrittore di gialli"]
     },
-    { q: "Quale località, all'estremità orientale degli Hamptons, è famosa per il suo faro?",
-      options: ["Montauk", "Sag Harbor", "Bridgehampton", "Quogue"]
+    { q: "Come si chiama la protagonista dei romanzi che Castle scrive ispirandosi a Beckett?",
+      options: ["Nikki Heat", "Jessica Fletcher", "Lisbeth Salander", "Temperance Brennan"]
     },
-    { q: "Quale presidente americano autorizzò la costruzione del faro della domanda precedente?",
-      options: ["Thomas Jefferson", "George Washington", "Abraham Lincoln", "John Adams"]
+    { q: "Come si chiama l'eroe dei romanzi precedenti, che Castle fa morire all'inizio della serie?",
+      options: ["Jack Reacher", "Derrick Storm", "Harry Bosch", "Alex Cross"]
     },
-    { q: "Quale località degli Hamptons porta il nome di una città inglese?",
-      options: ["Bristol", "Plymouth", "Southampton", "Dover"]
+    { q: "In quale città è ambientata la serie?",
+      options: ["Los Angeles", "Chicago", "New York", "Boston"]
     },
-    { q: "Cos'era in passato Sag Harbor?",
-      options: ["Una base militare", "Una miniera d'oro", "Un porto per il tabacco", "Un porto baleniero"]
+    { q: "In quale distretto di polizia lavora Beckett?",
+      options: ["1°", "7°", "99°", "12°"]
     },
-    { q: "Quale pittore viveva e dipingeva a East Hampton con la moglie Lee Krasner?",
-      options: ["Jackson Pollock", "Andy Warhol", "Pablo Picasso", "Roy Lichtenstein"]
+    { q: "Come si chiama la figlia di Castle?",
+      options: ["Alexis", "Emma", "Sophie", "Kelly"]
     },
-    { q: "Quale storico campo da golf degli Hamptons ha ospitato lo US Open nel 2026?",
-      options: ["Augusta National", "Shinnecock Hills", "Pebble Beach", "St Andrews"]
+    { q: "Che lavoro fa Martha Rodgers, la madre di Castle?",
+      options: ["Avvocata", "Attrice", "Pittrice", "Chef"]
     },
-    { q: "Quale festa americana segna tradizionalmente la fine dell'estate negli Hamptons?",
-      options: ["Thanksgiving", "Independence Day", "Labor Day", "Halloween"]
+    { q: "Come si chiamano i due detective che lavorano in squadra con Beckett?",
+      options: ["Starsky e Hutch", "Benson e Stabler", "Esposito e Ryan", "Crockett e Tubbs"]
     },
-    { q: "Come si chiama il celebre pullman di linea diretto agli Hamptons?",
-      options: ["Greyhound", "Megabus", "Coastal Express", "Hampton Jitney"]
+    { q: "Che lavoro fa Lanie Parish, l'amica di Beckett?",
+      options: ["Capitano di polizia", "Avvocata", "Psicologa", "Medico legale"]
     },
-    { q: "In quale serie TV un medico in disgrazia diventa il \"dottore dei ricchi\" negli Hamptons?",
-      options: ["Royal Pains", "Dr. House", "Grey's Anatomy", "Scrubs"]
+    { q: "Quale parola è diventata il simbolo dell'amore tra Castle e Beckett?",
+      options: ["Always", "Forever", "Together", "Promise"]
     },
-    { q: "Quale serie TV racconta una giovane donna che torna negli Hamptons per vendicarsi?",
-      options: ["Gossip Girl", "Revenge", "The O.C.", "Desperate Housewives"]
+    { q: "Quante stagioni ha avuto la serie?",
+      options: ["6", "8", "10", "12"]
     },
-    { q: "In quale film Jack Nicholson e Diane Keaton si innamorano in una villa negli Hamptons?",
-      options: ["Qualcosa è cambiato", "Voglia di tenerezza", "Tutto può succedere", "Shining"]
+    { q: "Su quale rete americana andava in onda la serie?",
+      options: ["CBS", "NBC", "ABC", "Fox"]
     },
-    { q: "In quale serie TV, ambientata in una località balneare degli Hamptons, si centra su una relazione clandestina?",
-      options: ["Big Little Lies", "Downton Abbey", "Mad Men", "The Affair"]
+    { q: "In quale serie di fantascienza l'attore che interpreta Castle era il capitano Malcolm Reynolds?",
+      options: ["Star Trek", "Battlestar Galactica", "Stargate", "Firefly"]
     },
-    { q: "Il documentario \"Grey Gardens\" racconta due parenti di quale First Lady, che vivevano in una villa degli Hamptons?",
-      options: ["Jacqueline Kennedy", "Michelle Obama", "Nancy Reagan", "Eleanor Roosevelt"]
+    { q: "Qual è il sottotitolo italiano della serie?",
+      options: ["Detective tra le righe", "Il giallista", "Scrittore in giallo", "Delitti d'autore"]
     }
 ];
 
