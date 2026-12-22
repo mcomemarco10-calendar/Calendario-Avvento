@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/kv.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/s.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Castle</h1>
+<h1>🧩 Puzzle Quiz: Criminal Minds</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "Chi interpreta Richard Castle?",
-      options: ["Simon Baker", "Nathan Fillion", "Matthew Perry", "Neil Patrick Harris"]
+    { q: "Quanti dottorati ha Spencer Reid nelle prime stagioni?",
+      options: ["2", "3", "4", "5"]
     },
-    { q: "Chi interpreta la detective Kate Beckett?",
-      options: ["Emily Deschanel", "Jennifer Love Hewitt", "Stana Katic", "Sarah Shahi"]
+    { q: "Come chiama Derek Morgan l'analista Penelope Garcia?",
+      options: ["Sweetheart", "Honey", "Baby Girl", "Princess"]
     },
-    { q: "Che lavoro fa Richard Castle?",
-      options: ["Avvocato", "Giornalista", "Medico legale", "Scrittore di gialli"]
+    { q: "Cosa si sente quasi sempre all'inizio e alla fine di ogni episodio?",
+      options: ["La ricostruzione del crimine", "Una canzone", "L'intervista a un vero agente FBI", "Una citazione"]
     },
-    { q: "Come si chiama la protagonista dei romanzi che Castle scrive ispirandosi a Beckett?",
-      options: ["Nikki Heat", "Jessica Fletcher", "Lisbeth Salander", "Temperance Brennan"]
+    { q: "Come si chiama la madre di Reid, ricoverata in una clinica psichiatrica?",
+      options: ["Diana", "Haley", "Elizabeth", "Carolyn"]
     },
-    { q: "Come si chiama l'eroe dei romanzi precedenti, che Castle fa morire all'inizio della serie?",
-      options: ["Jack Reacher", "Derrick Storm", "Harry Bosch", "Alex Cross"]
+    { q: "Come si chiama il figlio di Hotch?",
+      options: ["Henry", "Jack", "Michael", "Sean"]
     },
-    { q: "In quale città è ambientata la serie?",
-      options: ["Los Angeles", "Chicago", "New York", "Boston"]
+    { q: "Quale membro fondatore lascia la squadra all'inizio della terza stagione?",
+      options: ["Aaron Hotchner", "Derek Morgan", "Jason Gideon", "Spencer Reid"]
     },
-    { q: "In quale distretto di polizia lavora Beckett?",
-      options: ["1°", "7°", "99°", "12°"]
+    { q: "Quale attore interpretava il primo capo carismatico della squadra?",
+      options: ["Joe Mantegna", "Thomas Gibson", "Shemar Moore", "Mandy Patinkin"]
     },
-    { q: "Come si chiama la figlia di Castle?",
-      options: ["Alexis", "Emma", "Sophie", "Kelly"]
+    { q: "Quale serial killer uccide Haley, la moglie di Hotch?",
+      options: ["George Foyet", "Ian Doyle", "Il Replicatore", "Frank Breitkopf"]
     },
-    { q: "Che lavoro fa Martha Rodgers, la madre di Castle?",
-      options: ["Avvocata", "Attrice", "Pittrice", "Chef"]
+    { q: "Da quale criminale Emily Prentiss deve fuggire fingendosi morta nella sesta stagione?",
+      options: ["Tobias Hankel", "Ian Doyle", "Frank Breitkopf", "Peter Lewis"]
     },
-    { q: "Come si chiamano i due detective che lavorano in squadra con Beckett?",
-      options: ["Starsky e Hutch", "Benson e Stabler", "Esposito e Ryan", "Crockett e Tubbs"]
+    { q: "In quale città si nasconde Prentiss mentre tutti la credono morta?",
+      options: ["Londra", "Roma", "Parigi", "Madrid"]
     },
-    { q: "Che lavoro fa Lanie Parish, l'amica di Beckett?",
-      options: ["Capitano di polizia", "Avvocata", "Psicologa", "Medico legale"]
+    { q: "Chi interpreta David Rossi?",
+      options: ["Thomas Gibson", "Mandy Patinkin", "Shemar Moore", "Joe Mantegna"]
     },
-    { q: "Quale parola è diventata il simbolo dell'amore tra Castle e Beckett?",
-      options: ["Always", "Forever", "Together", "Promise"]
+    { q: "Qual è il primo ruolo di JJ nella squadra?",
+      options: ["Addetta ai rapporti con i media", "Medico legale", "Psicologa", "Avvocata"]
     },
-    { q: "Quante stagioni ha avuto la serie?",
-      options: ["6", "8", "10", "12"]
+    { q: "Chi interpreta Kate Callahan, l'agente che entra nella squadra nella decima stagione?",
+      options: ["Jeanne Tripplehorn", "Jennifer Love Hewitt", "Rachel Nichols", "Paget Brewster"]
     },
-    { q: "Su quale rete americana andava in onda la serie?",
+    { q: "Come si chiama la donna, conosciuta solo al telefono da un membro della squadra, uccisa nell'ottava stagione?",
+      options: ["Lila", "Austin", "Maeve", "Rebecca"]
+    },
+    { q: "Come si chiama la severa caposezione che spesso si scontra con Hotch?",
+      options: ["Mateo Cruz", "Jennifer Jareau", "Ashley Seaver", "Erin Strauss"]
+    },
+    { q: "Su quale rete americana debuttò \"Criminal Minds\" nel 2005?",
       options: ["CBS", "NBC", "ABC", "Fox"]
-    },
-    { q: "In quale serie di fantascienza l'attore che interpreta Castle era il capitano Malcolm Reynolds?",
-      options: ["Star Trek", "Battlestar Galactica", "Stargate", "Firefly"]
-    },
-    { q: "Qual è il sottotitolo italiano della serie?",
-      options: ["Detective tra le righe", "Il giallista", "Scrittore in giallo", "Delitti d'autore"]
     }
 ];
 
