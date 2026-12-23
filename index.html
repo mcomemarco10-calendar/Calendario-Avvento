@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/s.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/mdp.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Criminal Minds</h1>
+<h1>🧩 Puzzle Quiz: Clint Eastwood</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "Quanti dottorati ha Spencer Reid nelle prime stagioni?",
-      options: ["2", "3", "4", "5"]
+    { q: "Quale serie TV western lanciò Clint Eastwood negli anni '50 e '60?",
+      options: ["Bonanza", "Rawhide", "Gunsmoke", "Il virginiano"]
     },
-    { q: "Come chiama Derek Morgan l'analista Penelope Garcia?",
-      options: ["Sweetheart", "Honey", "Baby Girl", "Princess"]
+    { q: "Come viene chiamato il personaggio di Eastwood in \"Per qualche dollaro in più\"?",
+      options: ["Joe", "Tuco", "Il Monco", "Sentenza"]
     },
-    { q: "Cosa si sente quasi sempre all'inizio e alla fine di ogni episodio?",
-      options: ["La ricostruzione del crimine", "Una canzone", "L'intervista a un vero agente FBI", "Una citazione"]
+    { q: "Chi interpreta Tuco, \"il brutto\", ne \"Il buono, il brutto, il cattivo\"?",
+      options: ["Lee Van Cleef", "Gian Maria Volonté", "Klaus Kinski", "Eli Wallach"]
     },
-    { q: "Come si chiama la madre di Reid, ricoverata in una clinica psichiatrica?",
-      options: ["Diana", "Haley", "Elizabeth", "Carolyn"]
+    { q: "Quale pistola usa l'ispettore Callaghan in \"Ispettore Callaghan: il caso Scorpio è tuo!\"?",
+      options: ["Smith & Wesson Model 29 .44 Magnum", "Colt Python .357", "Beretta 92", "Desert Eagle"]
     },
-    { q: "Come si chiama il figlio di Hotch?",
-      options: ["Henry", "Jack", "Michael", "Sean"]
+    { q: "Qual è stato il primo film diretto da Clint Eastwood, nel 1971?",
+      options: ["Il texano dagli occhi di ghiaccio", "Brivido nella notte", "Lo straniero senza nome", "Gunny"]
     },
-    { q: "Quale membro fondatore lascia la squadra all'inizio della terza stagione?",
-      options: ["Aaron Hotchner", "Derek Morgan", "Jason Gideon", "Spencer Reid"]
+    { q: "Per quale western vinse gli Oscar come miglior film e miglior regia nel 1993?",
+      options: ["Il texano dagli occhi di ghiaccio", "Il cavaliere pallido", "Gli spietati", "Joe Kidd"]
     },
-    { q: "Quale attore interpretava il primo capo carismatico della squadra?",
-      options: ["Joe Mantegna", "Thomas Gibson", "Shemar Moore", "Mandy Patinkin"]
+    { q: "Quante volte Clint Eastwood ha vinto l'Oscar come miglior regista?",
+      options: ["Nessuna", "1", "3", "2"]
     },
-    { q: "Quale serial killer uccide Haley, la moglie di Hotch?",
-      options: ["George Foyet", "Ian Doyle", "Il Replicatore", "Frank Breitkopf"]
+    { q: "Di quale città californiana Clint Eastwood è stato sindaco?",
+      options: ["Carmel-by-the-Sea", "San Francisco", "Sacramento", "Malibu"]
     },
-    { q: "Da quale criminale Emily Prentiss deve fuggire fingendosi morta nella sesta stagione?",
-      options: ["Tobias Hankel", "Ian Doyle", "Frank Breitkopf", "Peter Lewis"]
+    { q: "In quale film Eastwood ha come compagno di avventure l'orango Clyde?",
+      options: ["Fuga da Alcatraz", "Filo da torcere", "Il cavaliere pallido", "Bronco Billy"]
     },
-    { q: "In quale città si nasconde Prentiss mentre tutti la credono morta?",
-      options: ["Londra", "Roma", "Parigi", "Madrid"]
+    { q: "Chi era la protagonista femminile de \"I ponti di Madison County\"?",
+      options: ["Diane Keaton", "Jessica Lange", "Meryl Streep", "Susan Sarandon"]
     },
-    { q: "Chi interpreta David Rossi?",
-      options: ["Thomas Gibson", "Mandy Patinkin", "Shemar Moore", "Joe Mantegna"]
+    { q: "In quale lingua è girato quasi interamente \"Lettere da Iwo Jima\"?",
+      options: ["Inglese", "Coreano", "Cinese", "Giapponese"]
     },
-    { q: "Qual è il primo ruolo di JJ nella squadra?",
-      options: ["Addetta ai rapporti con i media", "Medico legale", "Psicologa", "Avvocata"]
+    { q: "Di quale anno è la Ford Gran Torino che dà il titolo al film del 2008?",
+      options: ["1972", "1968", "1985", "1979"]
     },
-    { q: "Chi interpreta Kate Callahan, l'agente che entra nella squadra nella decima stagione?",
-      options: ["Jeanne Tripplehorn", "Jennifer Love Hewitt", "Rachel Nichols", "Paget Brewster"]
+    { q: "Chi interpreta il cecchino Chris Kyle in \"American Sniper\"?",
+      options: ["Jeremy Renner", "Bradley Cooper", "Tom Hardy", "Chris Pratt"]
     },
-    { q: "Come si chiama la donna, conosciuta solo al telefono da un membro della squadra, uccisa nell'ottava stagione?",
-      options: ["Lila", "Austin", "Maeve", "Rebecca"]
+    { q: "Su quale fiume ammara l'aereo pilotato da Tom Hanks in \"Sully\"?",
+      options: ["Mississippi", "Potomac", "Hudson", "East River"]
     },
-    { q: "Come si chiama la severa caposezione che spesso si scontra con Hotch?",
-      options: ["Mateo Cruz", "Jennifer Jareau", "Ashley Seaver", "Erin Strauss"]
+    { q: "Qual è considerato l'ultimo film diretto da Eastwood, prima del ritiro annunciato nel 2026?",
+      options: ["Cry Macho", "Il corriere - The Mule", "Richard Jewell", "Giurato numero 2"]
     },
-    { q: "Su quale rete americana debuttò \"Criminal Minds\" nel 2005?",
-      options: ["CBS", "NBC", "ABC", "Fox"]
+    { q: "Quale figlio di Clint, contrabbassista jazz, ha composto le musiche di diversi suoi film?",
+      options: ["Kyle Eastwood", "Scott Eastwood", "Kimber Eastwood", "Francesca Eastwood"]
     }
 ];
 
