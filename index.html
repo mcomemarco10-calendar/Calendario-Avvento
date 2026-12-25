@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/pp.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/film.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Clint Eastwood 2</h1>
+<h1>🧩 Puzzle Quiz: Natale</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "In quale città è nato Clint Eastwood, nel 1930?",
-      options: ["Los Angeles", "San Francisco", "Chicago", "Seattle"]
+    { q: "In quale paese San Francesco allestì il primo presepe vivente, nel 1223?",
+      options: ["Assisi", "Greccio", "Betlemme", "Napoli"]
     },
-    { q: "In quale zona della Spagna furono girate molte scene della trilogia del dollaro?",
-      options: ["Valencia", "Catalogna", "Almería", "Galizia"]
+    { q: "A quale antica festa romana si sovrapponeva il 25 dicembre?",
+      options: ["Lupercali", "Floralia", "Natale del Sole Invitto", "Vinalia"]
     },
-    { q: "Di quale film di Akira Kurosawa \"Per un pugno di dollari\" è un remake non ufficiale?",
-      options: ["I sette samurai", "Rashomon", "Ran", "La sfida del samurai (Yojimbo)"]
+    { q: "In quale Paese fu cantata per la prima volta \"Astro del ciel\" (Stille Nacht), nel 1818?",
+      options: ["Germania", "Svizzera", "Polonia", "Austria"]
     },
-    { q: "In quale film l'ispettore Callaghan pronuncia la celebre frase \"Go ahead, make my day\"?",
-      options: ["Coraggio... fatti ammazzare", "Una 44 Magnum per l'ispettore Callaghan", "Cielo di piombo, ispettore Callaghan", "Scommessa con la morte"]
+    { q: "Chi scrisse \"Tu scendi dalle stelle\"?",
+      options: ["Sant'Alfonso Maria de' Liguori", "San Francesco d'Assisi", "Giuseppe Verdi", "San Filippo Neri"]
     },
-    { q: "Quale detenuto realmente esistito interpreta Eastwood in \"Fuga da Alcatraz\"?",
-      options: ["Al Capone", "Frank Morris", "Robert Stroud", "Whitey Bulger"]
+    { q: "Da quale Paese arriva la tradizione dell'albero di Natale?",
+      options: ["Inghilterra", "Germania", "Stati Uniti", "Russia"]
     },
-    { q: "Quale attrice vinse l'Oscar per \"Million Dollar Baby\"?",
-      options: ["Charlize Theron", "Halle Berry", "Hilary Swank", "Reese Witherspoon"]
+    { q: "Quale regina contribuì a diffondere l'albero di Natale in Italia, allestendolo al Quirinale?",
+      options: ["Elena di Montenegro", "Maria José", "Margherita di Savoia", "Maria Teresa d'Austria"]
     },
-    { q: "Quali attori vinsero l'Oscar per \"Mystic River\"?",
-      options: ["Kevin Bacon e Laurence Fishburne", "Matt Damon e Ben Affleck", "Morgan Freeman e Gene Hackman", "Sean Penn e Tim Robbins"]
+    { q: "Chi ha reso famosa l'immagine moderna di Babbo Natale vestito di rosso, negli anni '30?",
+      options: ["Walt Disney", "Norman Rockwell", "Andy Warhol", "Haddon Sundblom, per la Coca-Cola"]
     },
-    { q: "A chi è dedicato \"Gli spietati\" nei titoli di coda?",
-      options: ["A Sergio e Don", "A John Ford", "A sua madre", "A Gary Cooper"]
+    { q: "In quale città italiana riposano le reliquie del santo vescovo che ha ispirato Babbo Natale?",
+      options: ["Bari", "Palermo", "Roma", "Napoli"]
     },
-    { q: "A quale leggenda del jazz è dedicato il film \"Bird\", diretto da Eastwood nel 1988?",
-      options: ["Miles Davis", "Charlie Parker", "Louis Armstrong", "John Coltrane"]
+    { q: "Quante sono le renne di Babbo Natale nella celebre poesia americana \"A Visit from St. Nicholas\" (1823)?",
+      options: ["6", "8", "9", "12"]
     },
-    { q: "Quale sport è al centro del film \"Invictus\"?",
-      options: ["Calcio", "Cricket", "Rugby", "Atletica"]
+    { q: "Nel \"Canto di Natale\" di Dickens, come si chiama il socio defunto che appare a Scrooge?",
+      options: ["Bob Cratchit", "Fezziwig", "Jacob Marley", "Tiny Tim"]
     },
-    { q: "In quale film Eastwood ruba un caccia supersonico sovietico?",
-      options: ["Space Cowboys", "Gunny", "Nel centro del mirino", "Firefox - Volpe di fuoco"]
+    { q: "Secondo la leggenda, come si chiamava lo sguattero che inventò il panettone alla corte di Ludovico il Moro?",
+      options: ["Caterina", "Ugo", "Marco", "Toni"]
     },
-    { q: "Che lavoro fa il personaggio di Eastwood in \"Nel centro del mirino\" (1993)?",
-      options: ["Agente del Secret Service", "Giornalista", "Ispettore della omicidi", "Pilota di linea"]
+    { q: "In quale città è nato il pandoro?",
+      options: ["Verona", "Milano", "Venezia", "Torino"]
     },
-    { q: "Chi interpreta Eastwood nel film \"Gunny\"?",
-      options: ["Un pilota dell'Air Force", "Un sergente dei Marines", "Un agente della CIA", "Un paracadutista dell'esercito"]
+    { q: "Chi canta \"Feliz Navidad\"?",
+      options: ["Julio Iglesias", "José Feliciano", "Ricky Martin", "Enrique Iglesias"]
     },
-    { q: "Cosa trasporta il protagonista di \"Il corriere - The Mule\"?",
-      options: ["Armi", "Denaro rubato", "Droga per un cartello", "Opere d'arte"]
+    { q: "Chi ha scritto la canzone \"White Christmas\"?",
+      options: ["Cole Porter", "George Gershwin", "Irving Berlin", "Frank Sinatra"]
     },
-    { q: "Chi è la protagonista di \"Changeling\", diretto da Eastwood nel 2008?",
-      options: ["Nicole Kidman", "Charlize Theron", "Julia Roberts", "Angelina Jolie"]
+    { q: "In quale di questi Paesi il Natale si festeggia di solito il 7 gennaio?",
+      options: ["Grecia", "Romania", "Bulgaria", "Russia"]
     },
-    { q: "Chi interpreta il sensitivo protagonista di \"Hereafter\"?",
-      options: ["Matt Damon", "Leonardo DiCaprio", "Tom Hanks", "Bradley Cooper"]
+    { q: "In \"Mamma, ho riperso l'aereo\", in quale città si ritrova da solo Kevin?",
+      options: ["New York", "Chicago", "Miami", "Parigi"]
     }
 ];
 
