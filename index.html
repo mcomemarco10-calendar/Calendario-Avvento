@@ -35,8 +35,8 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/IMG_9047.webp");
-    background-size: 400px 400px
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/IMG_098.jpg");
+    background-size: 400px 400px;
 }
 #question-box {
     margin-top: 15px;
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Natale</h1>
+<h1>🧩 Puzzle Quiz: Stefano</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "In quale paese San Francesco allestì il primo presepe vivente, nel 1223?",
-      options: ["Assisi", "Greccio", "Betlemme", "Napoli"]
+    { q: "Come morì Santo Stefano?",
+      options: ["Crocifisso", "Lapidato", "Decapitato", "Bruciato sul rogo"]
     },
-    { q: "A quale antica festa romana si sovrapponeva il 25 dicembre?",
-      options: ["Lupercali", "Floralia", "Natale del Sole Invitto", "Vinalia"]
+    { q: "Quale ruolo aveva Stefano nella prima comunità cristiana?",
+      options: ["Apostolo", "Vescovo", "Diacono", "Profeta"]
     },
-    { q: "In quale Paese fu cantata per la prima volta \"Astro del ciel\" (Stille Nacht), nel 1818?",
-      options: ["Germania", "Svizzera", "Polonia", "Austria"]
+    { q: "In quale libro della Bibbia è raccontato il martirio di Santo Stefano?",
+      options: ["Vangelo di Luca", "Apocalisse", "Lettera ai Romani", "Atti degli Apostoli"]
     },
-    { q: "Chi scrisse \"Tu scendi dalle stelle\"?",
-      options: ["Sant'Alfonso Maria de' Liguori", "San Francesco d'Assisi", "Giuseppe Verdi", "San Filippo Neri"]
+    { q: "Chi assisteva alla sua uccisione e in seguito divenne uno dei più grandi apostoli?",
+      options: ["Saulo, il futuro San Paolo", "Simon Pietro", "Giuda Iscariota", "Ponzio Pilato"]
     },
-    { q: "Da quale Paese arriva la tradizione dell'albero di Natale?",
-      options: ["Inghilterra", "Germania", "Stati Uniti", "Russia"]
+    { q: "Di quali lavoratori è patrono Santo Stefano?",
+      options: ["Dei pescatori", "Dei tagliapietre e dei muratori", "Dei medici", "Dei viaggiatori"]
     },
-    { q: "Quale regina contribuì a diffondere l'albero di Natale in Italia, allestendolo al Quirinale?",
-      options: ["Elena di Montenegro", "Maria José", "Margherita di Savoia", "Maria Teresa d'Austria"]
+    { q: "In quale città fu ucciso Santo Stefano?",
+      options: ["Roma", "Antiochia", "Gerusalemme", "Damasco"]
     },
-    { q: "Chi ha reso famosa l'immagine moderna di Babbo Natale vestito di rosso, negli anni '30?",
-      options: ["Walt Disney", "Norman Rockwell", "Andy Warhol", "Haddon Sundblom, per la Coca-Cola"]
+    { q: "In quale anno, secondo la tradizione, fu ucciso Santo Stefano?",
+      options: ["33 d.C.", "70 d.C.", "100 d.C.", "36 d.C."]
     },
-    { q: "In quale città italiana riposano le reliquie del santo vescovo che ha ispirato Babbo Natale?",
-      options: ["Bari", "Palermo", "Roma", "Napoli"]
+    { q: "Cosa fece Stefano poco prima di morire?",
+      options: ["Chiese a Dio di perdonare i suoi uccisori", "Maledisse i suoi giudici", "Chiese di essere sepolto a Roma", "Rimase in silenzio"]
     },
-    { q: "Quante sono le renne di Babbo Natale nella celebre poesia americana \"A Visit from St. Nicholas\" (1823)?",
-      options: ["6", "8", "9", "12"]
+    { q: "In quale anno è nato Stefano De Martino?",
+      options: ["1985", "1989", "1992", "1994"]
     },
-    { q: "Nel \"Canto di Natale\" di Dickens, come si chiama il socio defunto che appare a Scrooge?",
-      options: ["Bob Cratchit", "Fezziwig", "Jacob Marley", "Tiny Tim"]
+    { q: "In quale talent show si è fatto conoscere Stefano De Martino come ballerino?",
+      options: ["X Factor", "Ballando con le stelle", "Amici", "Tú sí que vales"]
     },
-    { q: "Secondo la leggenda, come si chiamava lo sguattero che inventò il panettone alla corte di Ludovico il Moro?",
-      options: ["Caterina", "Ugo", "Marco", "Toni"]
+    { q: "Quale programma comico di Rai 2 conduce De Martino dal 2019?",
+      options: ["Il cantante mascherato", "Tale e quale show", "I soliti ignoti", "Stasera tutto è possibile"]
     },
-    { q: "In quale città è nato il pandoro?",
-      options: ["Verona", "Milano", "Venezia", "Torino"]
+    { q: "Come si chiama il varietà di De Martino ispirato al locale del suo bisnonno a Torre Annunziata?",
+      options: ["Bar Stella", "Caffè Napoli", "Meglio stasera", "Il bar del porto"]
     },
-    { q: "Chi canta \"Feliz Navidad\"?",
-      options: ["Julio Iglesias", "José Feliciano", "Ricky Martin", "Enrique Iglesias"]
+    { q: "Nel 2024 De Martino è diventato conduttore di \"Affari tuoi\". Chi ha sostituito?",
+      options: ["Carlo Conti", "Amadeus", "Flavio Insinna", "Paolo Bonolis"]
     },
-    { q: "Chi ha scritto la canzone \"White Christmas\"?",
-      options: ["Cole Porter", "George Gershwin", "Irving Berlin", "Frank Sinatra"]
+    { q: "Quale festival condurrà De Martino nel febbraio 2027, come conduttore e direttore artistico?",
+      options: ["Festival di Castrocaro", "Festival di Napoli", "Festival di Sanremo", "Zecchino d'Oro"]
     },
-    { q: "In quale di questi Paesi il Natale si festeggia di solito il 7 gennaio?",
-      options: ["Grecia", "Romania", "Bulgaria", "Russia"]
+    { q: "Come si chiamava lo speciale delle feste condotto da De Martino su Rai 2?",
+      options: ["Natale con i tuoi", "Aspettando Natale", "Buone feste a tutti", "Da Natale a Santo Stefano"]
     },
-    { q: "In \"Mamma, ho riperso l'aereo\", in quale città si ritrova da solo Kevin?",
-      options: ["New York", "Chicago", "Miami", "Parigi"]
+    { q: "Con chi è stato sposato Stefano De Martino?",
+      options: ["Belén Rodríguez", "Emma Marrone", "Elodie", "Michelle Hunziker"]
     }
 ];
 
