@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/mmm.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/una.jpg");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Woody Allen</h1>
+<h1>🧩 Puzzle Quiz: Robin Williams</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,53 +96,53 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "In quale film Woody Allen dice: \"Il mio cervello è il mio secondo organo preferito\"?",
-      options: ["Il dittatore dello stato libero di Bananas", "Il dormiglione", "Prendi i soldi e scappa", "Amore e guerra"]
+    { q: "In \"Jumanji\", per quanti anni il protagonista rimane intrappolato nel gioco?",
+      options: ["20", "26", "30", "15"]
     },
-    { q: "Nel monologo iniziale di un suo celebre film, il protagonista cita la battuta di chi non vorrebbe mai far parte di un club che accettasse uno come lui come socio. A quale comico è attribuita?",
-      options: ["Charlie Chaplin", "Buster Keaton", "Groucho Marx", "Jerry Lewis"]
+    { q: "Come si chiama il personaggio di Robin Williams in \"Jumanji\"?",
+      options: ["Peter Shepherd", "Carl Bentley", "Alan Parrish", "Sam Whittle"]
     },
-    { q: "Secondo la voce narrante all'inizio del suo thriller del 2005, cosa conta più di tutto nella vita?",
-      options: ["Il talento", "Il denaro", "L'amore", "La fortuna"]
+    { q: "Chi interpreta la giovane Judy in \"Jumanji\"?",
+      options: ["Mara Wilson", "Christina Ricci", "Scarlett Johansson", "Kirsten Dunst"]
     },
-    { q: "Quale suo film del 1977 vinse l'Oscar come miglior film?",
-      options: ["Io e Annie", "Manhattan", "Zelig", "Il dormiglione"]
+    { q: "\"Jumanji\" è tratto dal libro illustrato di quale autore?",
+      options: ["Chris Van Allsburg", "Roald Dahl", "Maurice Sendak", "Dr. Seuss"]
     },
-    { q: "Quale attrice, sua compagna e musa negli anni '70, vinse l'Oscar in un suo film?",
-      options: ["Mia Farrow", "Diane Keaton", "Meryl Streep", "Julia Roberts"]
+    { q: "In \"Jumanji\", cosa possiede la famiglia Parrish?",
+      options: ["Un negozio di giocattoli", "Una fabbrica di scarpe", "Una banca", "Una segheria"]
     },
-    { q: "Quale suo film del 1979, in bianco e nero e con le musiche di Gershwin, è dedicato alla sua città?",
-      options: ["Broadway Danny Rose", "Radio Days", "Manhattan", "New York Stories"]
+    { q: "Che lavoro fa Daniel Hillard, il protagonista di \"Mrs. Doubtfire\"?",
+      options: ["Insegnante", "Cuoco", "Doppiatore", "Attore di teatro"]
     },
-    { q: "Chi è la protagonista femminile di \"Match Point\"?",
-      options: ["Natalie Portman", "Keira Knightley", "Emma Watson", "Scarlett Johansson"]
+    { q: "In quale città è ambientato \"Mrs. Doubtfire\"?",
+      options: ["Los Angeles", "New York", "Chicago", "San Francisco"]
     },
-    { q: "In quale città è ambientato \"Match Point\"?",
-      options: ["Londra", "Parigi", "Roma", "Barcellona"]
+    { q: "Qual è il nome di battesimo di Mrs. Doubtfire?",
+      options: ["Euphegenia", "Esmeralda", "Eleanor", "Edwina"]
     },
-    { q: "Quale attrice vinse l'Oscar per \"Vicky Cristina Barcelona\"?",
-      options: ["Scarlett Johansson", "Penélope Cruz", "Rebecca Hall", "Monica Bellucci"]
+    { q: "Di quale nazionalità finge di essere Mrs. Doubtfire?",
+      options: ["Irlandese", "Scozzese", "Australiana", "Gallese"]
     },
-    { q: "Quale attrice vinse l'Oscar per \"Blue Jasmine\"?",
-      options: ["Nicole Kidman", "Kate Winslet", "Cate Blanchett", "Emma Stone"]
+    { q: "Quale attore interpreta Stu, il nuovo compagno della moglie in \"Mrs. Doubtfire\"?",
+      options: ["Hugh Grant", "Colin Firth", "Pierce Brosnan", "Liam Neeson"]
     },
-    { q: "Quale attore italiano recita in \"To Rome with Love\"?",
-      options: ["Alessandro Gassmann", "Massimo Ghini", "Pierfrancesco Favino", "Roberto Benigni"]
+    { q: "Quale premio Oscar ha vinto \"Mrs. Doubtfire\"?",
+      options: ["Miglior film", "Miglior attore protagonista", "Miglior colonna sonora", "Miglior trucco"]
     },
-    { q: "Quanti premi Oscar ha vinto Woody Allen?",
-      options: ["4", "1", "2", "7"]
+    { q: "Per quale film Robin Williams ha vinto l'Oscar come miglior attore non protagonista?",
+      options: ["Will Hunting - Genio ribelle", "L'attimo fuggente", "Good Morning, Vietnam", "La leggenda del re pescatore"]
     },
-    { q: "Cosa succede al protagonista del film \"Zelig\"?",
-      options: ["Diventa invisibile", "Assume l'aspetto di chi gli sta vicino", "Viaggia nel tempo", "Legge nel pensiero"]
+    { q: "In quale sitcom Robin Williams era il protagonista nei panni di un alieno?",
+      options: ["Happy Days", "Mork & Mindy", "Cin cin", "Taxi"]
     },
-    { q: "Quale traguardo ha raggiunto Woody Allen con \"Coup de chance\" (2023)?",
-      options: ["Il suo 30° film", "Il suo 40° film", "Il suo 50° film", "Il suo 60° film"]
+    { q: "In \"L'attimo fuggente\", come si chiama il professore interpretato da Robin Williams?",
+      options: ["Sean Maguire", "Adrian Cronauer", "John Keating", "Patch Adams"]
     },
-    { q: "In quale città Woody Allen ha sposato Soon-Yi Previn, nel 1997?",
-      options: ["Parigi", "New York", "Londra", "Venezia"]
+    { q: "In \"Good Morning, Vietnam\", che lavoro fa il personaggio di Robin Williams?",
+      options: ["Medico militare", "Pilota di elicotteri", "Cuoco dell'esercito", "Speaker radiofonico"]
     },
-    { q: "In quale città dovrebbe girare il suo prossimo film?",
-      options: ["Madrid", "Siviglia", "Barcellona", "Valencia"]
+    { q: "A quale personaggio dava la voce Robin Williams nella versione originale di \"Aladdin\"?",
+      options: ["Il Genio", "Jafar", "Il Sultano", "Iago"]
     }
 ];
 
@@ -170,6 +170,12 @@ for (let i = 0; i < 16; i++) {
     piece.dataset.position = `-${col * 100}px -${row * 100}px`;
     piece.style.top = (row * 25) + "%";
     piece.style.left = (col * 25) + "%";
+
+    if (i >= questions.length) {
+        piece.classList.add("answered", "revealed");
+        piece.style.backgroundPosition = piece.dataset.position;
+        piece.style.backgroundColor = "transparent";
+    }
 
     piece.addEventListener("click", () => {
         if (!piece.classList.contains("answered") && !locked) {
@@ -220,7 +226,7 @@ function checkAnswer(chosen) {
         piece.style.backgroundPosition = piece.dataset.position;
         piece.style.backgroundColor = "transparent";
         score++;
-        scoreEl.textContent = `Risposte corrette: ${score} / 16`;
+        scoreEl.textContent = `Risposte corrette: ${score} / ${questions.length}`;
     } else {
         buttons[chosen].classList.add("wrong");
         feedback.textContent = "❌ Sbagliato!";
