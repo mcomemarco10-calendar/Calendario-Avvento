@@ -35,8 +35,21 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/una.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/jjj.jpg");
     background-size: 400px 400px;
+}
+.prize {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: #f5c542;
+    font-weight: bold;
+    font-size: 15px;
+    text-shadow: 0 0 4px #000;
+}
+.revealed .prize {
+    display: none;
 }
 #question-box {
     margin-top: 15px;
@@ -85,7 +98,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Robin Williams</h1>
+<h1>🧩 Puzzle Quiz: Chi vuol essere milionario?</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -95,54 +108,55 @@ body {
     <button id="cancel-btn">Annulla</button>
 </div>
 <script>
+const prizes = ["100 €", "200 €", "300 €", "500 €", "1.000 €", "2.000 €", "3.000 €", "5.000 €", "10.000 €", "20.000 €", "40.000 €", "75.000 €", "150.000 €", "300.000 €", "500.000 €", "1.000.000 €"];
 const questions = [
-    { q: "In \"Jumanji\", per quanti anni il protagonista rimane intrappolato nel gioco?",
-      options: ["20", "26", "30", "15"]
+    { q: "Per 100 €: Da quale romanzo viene la frase \"Tutte le famiglie felici si somigliano\"?",
+      options: ["Delitto e castigo", "Anna Karenina", "I fratelli Karamazov", "Madame Bovary"]
     },
-    { q: "Come si chiama il personaggio di Robin Williams in \"Jumanji\"?",
-      options: ["Peter Shepherd", "Carl Bentley", "Alan Parrish", "Sam Whittle"]
+    { q: "Per 200 €: Chi ha vinto il Premio Strega 2026?",
+      options: ["Andrea Bajani", "Teresa Ciabatti", "Michele Mari", "Bianca Pitzorno"]
     },
-    { q: "Chi interpreta la giovane Judy in \"Jumanji\"?",
-      options: ["Mara Wilson", "Christina Ricci", "Scarlett Johansson", "Kirsten Dunst"]
+    { q: "Per 300 €: Chi ha dipinto \"La zattera della Medusa\"?",
+      options: ["Eugène Delacroix", "Jacques-Louis David", "Gustave Courbet", "Théodore Géricault"]
     },
-    { q: "\"Jumanji\" è tratto dal libro illustrato di quale autore?",
-      options: ["Chris Van Allsburg", "Roald Dahl", "Maurice Sendak", "Dr. Seuss"]
+    { q: "Per 500 €: Chi ha vinto il Premio Nobel per la Letteratura 2026?",
+      options: ["Anne Carson", "Han Kang", "László Krasznahorkai", "Can Xue"]
     },
-    { q: "In \"Jumanji\", cosa possiede la famiglia Parrish?",
-      options: ["Un negozio di giocattoli", "Una fabbrica di scarpe", "Una banca", "Una segheria"]
+    { q: "Per 1.000 €: Chi ha segnato il gol decisivo nella finale dei Mondiali 2026?",
+      options: ["Lamine Yamal", "Ferran Torres", "Nico Williams", "Mikel Oyarzabal"]
     },
-    { q: "Che lavoro fa Daniel Hillard, il protagonista di \"Mrs. Doubtfire\"?",
-      options: ["Insegnante", "Cuoco", "Doppiatore", "Attore di teatro"]
+    { q: "Per 2.000 €: Chi è stato premiato come miglior giocatore dei Mondiali 2026?",
+      options: ["Lamine Yamal", "Lionel Messi", "Rodri", "Kylian Mbappé"]
     },
-    { q: "In quale città è ambientato \"Mrs. Doubtfire\"?",
-      options: ["Los Angeles", "New York", "Chicago", "San Francisco"]
+    { q: "Per 3.000 €: Quale romanzo di Dickens comincia con \"Era il migliore dei tempi, era il peggiore dei tempi\"?",
+      options: ["Oliver Twist", "Grandi speranze", "Casa desolata", "Racconto di due città"]
     },
-    { q: "Qual è il nome di battesimo di Mrs. Doubtfire?",
-      options: ["Euphegenia", "Esmeralda", "Eleanor", "Edwina"]
+    { q: "Per 5.000 €: In quale museo si trova \"La Tempesta\" di Giorgione?",
+      options: ["Gallerie dell'Accademia, Venezia", "Uffizi, Firenze", "Pinacoteca di Brera, Milano", "Louvre, Parigi"]
     },
-    { q: "Di quale nazionalità finge di essere Mrs. Doubtfire?",
-      options: ["Irlandese", "Scozzese", "Australiana", "Gallese"]
+    { q: "Per 10.000 €: Chi ha vinto il Premio Nobel per la Fisica 2026?",
+      options: ["Giorgio Parisi", "Francis Halzen", "Anne L'Huillier", "Roger Penrose"]
     },
-    { q: "Quale attore interpreta Stu, il nuovo compagno della moglie in \"Mrs. Doubtfire\"?",
-      options: ["Hugh Grant", "Colin Firth", "Pierce Brosnan", "Liam Neeson"]
+    { q: "Per 20.000 €: Nel \"Gattopardo\", chi dice \"Se vogliamo che tutto rimanga come è, bisogna che tutto cambi\"?",
+      options: ["Il principe Fabrizio", "Padre Pirrone", "Tancredi", "Don Calogero Sedara"]
     },
-    { q: "Quale premio Oscar ha vinto \"Mrs. Doubtfire\"?",
-      options: ["Miglior film", "Miglior attore protagonista", "Miglior colonna sonora", "Miglior trucco"]
+    { q: "Per 40.000 €: Chi ha vinto il Premio Strega Europeo 2026?",
+      options: ["Annie Ernaux", "Jenny Erpenbeck", "Fernanda Melchor", "Leila Guerriero"]
     },
-    { q: "Per quale film Robin Williams ha vinto l'Oscar come miglior attore non protagonista?",
-      options: ["Will Hunting - Genio ribelle", "L'attimo fuggente", "Good Morning, Vietnam", "La leggenda del re pescatore"]
+    { q: "Per 75.000 €: Chi ha affrescato la Camera degli Sposi nel Palazzo Ducale di Mantova?",
+      options: ["Andrea Mantegna", "Piero della Francesca", "Giulio Romano", "Pisanello"]
     },
-    { q: "In quale sitcom Robin Williams era il protagonista nei panni di un alieno?",
-      options: ["Happy Days", "Mork & Mindy", "Cin cin", "Taxi"]
+    { q: "Per 150.000 €: Qual era il vero nome dello scrittore Italo Svevo?",
+      options: ["Ettore Fortunato", "Aron Hector Schmitz", "Ernesto Schmidt", "Guido Pescatori"]
     },
-    { q: "In \"L'attimo fuggente\", come si chiama il professore interpretato da Robin Williams?",
-      options: ["Sean Maguire", "Adrian Cronauer", "John Keating", "Patch Adams"]
+    { q: "Per 300.000 €: Da quale opera di Jean-Paul Sartre viene la frase \"L'inferno sono gli altri\"?",
+      options: ["La nausea", "Il muro", "A porte chiuse", "Le mosche"]
     },
-    { q: "In \"Good Morning, Vietnam\", che lavoro fa il personaggio di Robin Williams?",
-      options: ["Medico militare", "Pilota di elicotteri", "Cuoco dell'esercito", "Speaker radiofonico"]
+    { q: "Per 500.000 €: Per quale scoperta Deisseroth, Hegemann e Nagel hanno vinto il Nobel per la Medicina 2026?",
+      options: ["L'editing genetico CRISPR", "I vaccini a mRNA", "La microscopia crioelettronica", "L'optogenetica"]
     },
-    { q: "A quale personaggio dava la voce Robin Williams nella versione originale di \"Aladdin\"?",
-      options: ["Il Genio", "Jafar", "Il Sultano", "Iago"]
+    { q: "Per 1.000.000 €: Qual era il vero cognome del pittore veneziano detto \"il Tintoretto\"?",
+      options: ["Robusti", "Caliari", "Vecellio", "Barbarelli"]
     }
 ];
 
@@ -170,6 +184,8 @@ for (let i = 0; i < 16; i++) {
     piece.dataset.position = `-${col * 100}px -${row * 100}px`;
     piece.style.top = (row * 25) + "%";
     piece.style.left = (col * 25) + "%";
+
+    piece.innerHTML = '<span class="prize">' + prizes[i] + '</span>';
 
     if (i >= questions.length) {
         piece.classList.add("answered", "revealed");
