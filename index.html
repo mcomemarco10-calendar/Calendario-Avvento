@@ -35,7 +35,7 @@ body {
     cursor: default; /* Non cliccabile */
 }
 .revealed {
-    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/mmm.jpg");
+    background-image: url("https://raw.githubusercontent.com/mcomemarco10-calendar/Calendario-Avvento/main/ale.JPG");
     background-size: 400px 400px;
 }
 #question-box {
@@ -85,7 +85,7 @@ body {
 </style>
 </head>
 <body>
-<h1>🧩 Puzzle Quiz: Affari tuoi</h1>
+<h1>🧩 Puzzle Quiz: Buon compleanno Ale! 🎂</h1>
 <div id="puzzle-container"></div>
 <div id="score">Risposte corrette: 0 / 16</div>
 <div id="question-box">
@@ -96,57 +96,57 @@ body {
 </div>
 <script>
 const questions = [
-    { q: "In quale anno è andata in onda la prima puntata di \"Affari tuoi\"?",
-      options: ["2000", "2003", "2006", "2008"]
+    { q: "Quando si festeggia l'onomastico di Alessia?",
+      options: ["10 gennaio", "9 febbraio", "9 gennaio", "10 febbraio"]
     },
-    { q: "Chi è stato il primo conduttore di \"Affari tuoi\"?",
-      options: ["Pupo", "Max Giusti", "Paolo Bonolis", "Flavio Insinna"]
+    { q: "Quanti collegamenti ha Alessia su LinkedIn?",
+      options: ["18", "16", "17", "19"]
     },
-    { q: "Da quale Paese arriva \"Deal or No Deal\", il format originale da cui è nato \"Affari tuoi\"?",
-      options: ["Stati Uniti", "Regno Unito", "Spagna", "Paesi Bassi"]
+    { q: "Chi era Carlo Emilio Gadda?",
+      options: ["Un musicista", "Un attore", "Un chimico", "Un poeta"]
     },
-    { q: "Quanti pacchi ci sono in gioco ad \"Affari tuoi\"?",
-      options: ["20", "22", "26", "16"]
+    { q: "Prima di dedicarsi alla scrittura, Gadda era un ingegnere… di che tipo?",
+      options: ["Gestionale", "Elettronico", "Chimico", "Fisico"]
     },
-    { q: "Come viene chiamato il concorrente che gioca la partita della serata?",
-      options: ["Il concorrente d'oro", "Il pacchista", "Lo sfidante", "Il campione"]
+    { q: "Dove si trovava Marco quando Ale si è laureata?",
+      options: ["A New York", "A Parigi", "A Londra", "A Washington"]
     },
-    { q: "Come si chiama il misterioso personaggio che fa le offerte al telefono?",
-      options: ["Il Notaio", "Il Banchiere", "Il Dottore", "Il Professore"]
+    { q: "Qual è il film preferito di Ale?",
+      options: ["Fast & Furious", "Questione di tempo", "Inception", "Giurato numero 2"]
     },
-    { q: "Come si chiama il gioco finale in cui il concorrente può vincere 100.000 euro indovinando sulla cartina?",
-      options: ["Il pacco bonus", "Il gran finale", "L'Italia d'oro", "La Regione fortunata"]
+    { q: "Quale di questi film NON abbiamo visto insieme?",
+      options: ["Oppenheimer", "Giurato numero 2", "Killers of the Flower Moon", "Guardiani della Galassia Vol. 3"]
     },
-    { q: "Qual è il premio più alto che si può vincere oggi ad \"Affari tuoi\"?",
-      options: ["300.000 euro", "500.000 euro", "1.000.000 di euro", "100.000 euro"]
+    { q: "Quanti sono i set LEGO della storia delle esplorazioni lunari?",
+      options: ["3", "5", "4", "6"]
     },
-    { q: "Quale conduttrice ha guidato \"Affari tuoi\" per pochi mesi nel 2006?",
-      options: ["Lorella Cuccarini", "Antonella Clerici", "Simona Ventura", "Milly Carlucci"]
+    { q: "Dove ho incontrato Alessia per la prima volta?",
+      options: ["In un bar", "All'ufficio diplomi", "Al Sarca", "Al Bicocca Village"]
     },
-    { q: "Chi ha condotto \"Affari tuoi\" dal 2008 al 2013?",
-      options: ["Pupo", "Flavio Insinna", "Max Giusti", "Carlo Conti"]
+    { q: "Che calamita ho regalato ad Ale da Amsterdam?",
+      options: ["Una di Rembrandt", "Una della città", "Una dei tulipani", "Una di Van Gogh"]
     },
-    { q: "Quale conduttore ha guidato il programma in due periodi diversi, fino alla chiusura del 2017?",
-      options: ["Paolo Bonolis", "Pupo", "Max Giusti", "Flavio Insinna"]
+    { q: "Come chiama Ale Tia dopo che è andato dal parrucchiere?",
+      options: ["Ananas", "Mandarino", "Kiwi", "Dattero"]
     },
-    { q: "Come si chiamava lo speciale del 2020 condotto da Carlo Conti, con coppie di fidanzati in gioco?",
-      options: ["Viva gli sposi!", "Formato famiglia", "Pacchi d'amore", "Sì, lo voglio"]
+    { q: "Dopo che me l'hai presentata, dove abbiamo iniziato a chattare io e Ale?",
+      options: ["Su Instagram", "Su WhatsApp", "Su Messenger", "Su Facebook"]
     },
-    { q: "Con chi Amadeus ha condotto \"Affari tuoi - Formato famiglia\"?",
-      options: ["Paola Perego", "Giovanna Civitillo", "Antonella Clerici", "Lorella Cuccarini"]
+    { q: "Quanti anni ha Alessia Marcuzzi?",
+      options: ["52", "53", "55", "54"]
     },
-    { q: "Da dove va in onda \"Affari tuoi\" nella stagione 2026/27?",
-      options: ["Teatro delle Vittorie di Roma", "Auditorium Rai di Napoli", "Studi Rai di via Mecenate a Milano", "Teatro Ariston di Sanremo"]
+    { q: "Come si chiama l'azienda di trasporti vicino a casa di Ale?",
+      options: ["Italsempione", "Italtrans", "Tesla", "Bartolini"]
     },
-    { q: "Quale frase dice il concorrente per rifiutare l'offerta?",
-      options: ["No deal!", "Passo la mano", "Non accetto e cambio", "Rifiuto l'offerta e vado avanti"]
+    { q: "Quale dolce cita Ale nel suo profilo Instagram?",
+      options: ["Croissant", "Pain au chocolat", "Brioche", "Muffin"]
     },
-    { q: "Quale comico affianca Stefano De Martino in studio?",
-      options: ["Herbert Ballerina", "Maccio Capatonda", "Ivo Avido", "Lillo"]
+    { q: "Di chi è il compleanno oggi?",
+      options: ["Tia", "Marco", "Ale", "Zana"]
     }
 ];
 
-const _k = "0000000000000000";
+const _k = "3203213203102222";
 function _ok(i, c) { return (c * 3 + i * 5 + 1) % 4 === +_k[i]; }
 
 const container = document.getElementById("puzzle-container");
